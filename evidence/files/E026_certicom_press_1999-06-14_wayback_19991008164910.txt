@@ -1,0 +1,130 @@
+Found archived version of http://www.certicom.com/press/99/june1499.htm
+
+Archived URL: https://web.archive.org/web/19991008164910id_/http://www.certicom.com/press/99/june1499.htm
+Timestamp: 19991008164910
+Available: Yes
+
+Content-Type: text/html
+
+--- BEGIN UNTRUSTED ARCHIVED CONTENT ---
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN">
+<HTML>
+
+<HEAD>
+	<META HTTP-EQUIV="Content-Type" CONTENT="text/html;CHARSET=iso-8859-1">
+	<META NAME="Author" Content="FreeFrog Designs">
+	<TITLE>U.S. Government Endorses Elliptic Curve Cryptography</TITLE>
+</HEAD>
+
+<BODY TEXT="#222222" BGCOLOR="white" LINK="#000077" VLINK="#330033">
+
+<P>
+<TABLE BORDER="0" CELLPADDING="0" CELLSPACING="0">
+	<TR VALIGN="BOTTOM" height="60">
+		<TD HEIGHT="60" COLSPAN="2"><A HREF="http://www.certicom.com/"><IMG SRC="../../nav/b_press.jpg" WIDTH="600" HEIGHT="60" ALIGN="BOTTOM" ALT="Press Releases"
+			BORDER="0"></A></TD>
+	</TR>
+	<TR VALIGN="BOTTOM" height="23">
+		<TD HEIGHT="23" COLSPAN="2"><A HREF="../../search.htm"><IMG SRC="../../nav/bar.gif" WIDTH="600" HEIGHT="23" ALIGN="BOTTOM" ALT="bar" BORDER="0"></A></TD>
+	</TR>
+	<TR VALIGN="TOP">
+		<TD WIDTH="144"><IMG SRC="../../nav/n_blnk25.gif" WIDTH="144" HEIGHT="25" ALIGN="BOTTOM" BORDER="0"><A HREF="../../corp/index.htm"><IMG
+			SRC="../../nav/n_corp.gif" WIDTH="144" HEIGHT="44" ALIGN="BOTTOM" ALT="Corporate Information and Investor Relations"
+			BORDER="0"></A><A HREF="../index.htm"><IMG SRC="../../nav/n_press.gif" WIDTH="144" HEIGHT="30" ALIGN="BOTTOM" ALT="Press Releases"
+			BORDER="0"></A><A HREF="../kit.htm"><IMG SRC="../images/pr_kit.gif" WIDTH="144" HEIGHT="21" ALIGN="BOTTOM" ALT="Request a Press Kit"
+			BORDER="0"></A><A HREF="../../news/index.htm"><IMG SRC="../../nav/n_news.gif" WIDTH="144" HEIGHT="30" ALIGN="BOTTOM"
+			ALT="Certicom in the News" BORDER="0"></A><A HREF="../../ce2/index.htm"><IMG SRC="../../nav/n_ce2.gif" WIDTH="144"
+			HEIGHT="30" ALIGN="BOTTOM" ALT="ce2 Technologies" BORDER="0"></A><A HREF="../../ecc/index.htm"><IMG SRC="../../nav/n_ecc.gif"
+			WIDTH="144" HEIGHT="44" ALIGN="BOTTOM" ALT="ECC Classroom" BORDER="0"></A><A HREF="../../certifax/index.htm"><IMG
+			SRC="../../nav/n_cfax.gif" WIDTH="144" HEIGHT="30" ALIGN="BOTTOM" ALT="CertiFax" BORDER="0"></A><A HREF="../../pks/index.htm"><IMG
+			SRC="../../nav/n_events.gif" WIDTH="144" HEIGHT="44" ALIGN="BOTTOM" ALT="Certicom PKS '98" BORDER="0"></A><A HREF="../../stand/index.htm"><IMG
+			SRC="../../nav/n_stand.gif" WIDTH="144" HEIGHT="30" ALIGN="BOTTOM" ALT="Standards Activities" BORDER="0"></A><A
+			HREF="../../devsup/index.htm"><IMG SRC="../../nav/n_devsup.gif" WIDTH="144" HEIGHT="30" ALIGN="BOTTOM" ALT="Development Support"
+			BORDER="0"></A><A HREF="../../cont/index.htm"><IMG SRC="../../nav/n_cont.gif" WIDTH="144" HEIGHT="30" ALIGN="BOTTOM"
+			ALT="Contact Us" BORDER="0"></A><A HREF="../../index.shtml"><IMG SRC="../../nav/n_home.gif" WIDTH="144" HEIGHT="30"
+			ALIGN="BOTTOM" ALT="Certicom Home" BORDER="0"><IMG SRC="../../nav/n_logo.gif" WIDTH="144" HEIGHT="100" ALIGN="BOTTOM"
+			ALT="Certicom Home" BORDER="0"></A><IMG SRC="../../nav/n_end.gif" WIDTH="144" HEIGHT="27" ALIGN="BOTTOM" BORDER="0"></TD>
+		<TD>
+			<BLOCKQUOTE>
+				<P><BR>
+				<IMG SRC="../images/99press_revised.gif" WIDTH="163" HEIGHT="27" ALIGN="BOTTOM" BORDER="0"></P>
+
+				<P><B><FONT SIZE="5">U.S. Government Endorses Elliptic Curve Cryptography<BR>
+				</FONT></B><BR>
+				<B>NIST selection readies Certicom ECC technology for worldwide deployment<BR>
+				</B><BR>
+				<B><FONT SIZE="2">HAYWARD, Calif., June 14, 1999</FONT></B><FONT SIZE="2"> -- Certicom Corp., the leading provider
+				of next-generation encryption technology, today announced full support for the new ECC parameters just announced
+				by the National Institute of Standards and Technology (NIST). This landmark endorsement by the U.S. Government
+				will enable interoperability and scalability of Certicom technology worldwide.<BR>
+				<BR>
+				&quot;NIST is pleased to participate in the establishment of industry best practices,&quot; said Miles Smid, acting
+				chief of the computer security division, NIST. &quot;We are pleased to make these curves available to help strengthen
+				products using ECC.&quot;<BR>
+				<BR>
+				&quot;After 15 years of research and commercial development, it's gratifying to witness the culmination of widespread
+				industry adoption for ECC technology,&quot; said Scott Vanstone, founder and chief cryptographer of Certicom. &quot;We're
+				pleased to see that the NIST specifications support Certicom's cryptographic standards and technologies.&quot;<BR>
+				<BR>
+				&quot;The acceptance of ECC technology by NIST will further accelerate its adoption and enhance its interoperability
+				worldwide,&quot; said Dr. Li Gong, director of technology, consumer and embedded division, Sun Microsystems. &quot;ECC
+				technology's high performance provides significant benefits to constrained devices such as smart cards, set-top
+				boxes, cell phones, and other Internet and Java-enabled appliances.&quot;<BR>
+				<BR>
+				NIST's recommended curve parameters for ECC use were released on Tuesday, June 8, 1999. For more information, visit
+				</FONT><A HREF="http://csrc.nist.gov/encryption/"><FONT SIZE="2">http://csrc.nist.gov/encryption/</FONT></A><FONT
+				SIZE="2">.<BR>
+				<BR>
+				</FONT><B><FONT SIZE="2">About Elliptic Curve Cryptography<BR>
+				</FONT></B><FONT SIZE="2">Developed for a broad range of computing platforms and maximum interoperability, Certicom's
+				ECC technology enables strong, high performance security for every piece of the computing infrastructure, including
+				the new generation of small form-factor products such as handheld computers, pagers, cell phones and smart cards.
+				These products are the new Internet appliances for electronic commerce, demanding strong, highly efficient security.
+				Certicom's ECC implementation is optimized to provide more efficient, high-strength security at smaller key sizes
+				than traditional cryptographic systems. ECC minimizes power and bandwidth requirements, and addresses today's demand
+				for compact, full strength security for all electronic communications and commerce applications.<BR>
+				<BR>
+				</FONT><B><FONT SIZE="2">About Certicom<BR>
+				</FONT></B><FONT SIZE="2">Certicom is the leading provider of next-generation encryption technology used to build
+				strong, fast, and efficient security solutions. Major computing and communications companies, such as 3Com/Palm
+				Computing, BellSouth Wireless Data, Motorola, Pitney Bowes and VeriFone, incorporate Certicom's technology into
+				electronic commerce software, wireless messaging applications, and smart cards. With its acquisitions of Consensus
+				Development Corp. and Uptronics Incorporated, Certicom is the only source for a complete range of OEM security
+				products and services, including cryptographic toolkits, custom implementations, and security integration services
+				and consulting. Certicom's worldwide sales and marketing operations are based in Hayward, Calif., with cryptographic
+				research and product development in Toronto, Canada. Certicom shares are traded on the Toronto Stock Exchange under
+				the symbol &quot;CIC.&quot; For more information, visit Certicom's Web site at </FONT><A HREF="http://www.certicom.com"><FONT
+				SIZE="2">http://www.certicom.com</FONT></A><FONT SIZE="2">.<BR>
+				<BR>
+				# # #<BR>
+				<BR>
+				Certicom is a registered trademark of Certicom Corp. All other companies and products listed herein are trademarks
+				or registered trademarks of their respective holders.<BR>
+				<BR>
+				For further information: <BR>
+				<BR>
+				David Krane <BR>
+				Director, Corporate Communications<BR>
+				Certicom Corp. <BR>
+				(510) 780-5420<BR>
+				</FONT><A HREF="mailto:dkrane@certicom.com"><FONT SIZE="2">dkrane@certicom.com</FONT></A></P>
+				<P ALIGN="CENTER"><A HREF="../index.htm"><IMG SRC="../../nav/nav_indx.gif" WIDTH="52" HEIGHT="14" ALIGN="BOTTOM"
+				BORDER="0"></A>&nbsp;</P>
+				<P>
+<HR ALIGN="CENTER">
+</P>
+				<P ALIGN="CENTER"><FONT SIZE="1">Copyright &copy; Certicom Corp., 1997 - 1999. All rights reserved.</FONT>
+			</BLOCKQUOTE>
+		</TD>
+	</TR>
+	<TR>
+		<TD WIDTH="144">&nbsp;</TD>
+		<TD>&nbsp;</TD>
+	</TR>
+</TABLE>
+
+
+</BODY>
+
+</HTML>
+--- END UNTRUSTED ARCHIVED CONTENT ---

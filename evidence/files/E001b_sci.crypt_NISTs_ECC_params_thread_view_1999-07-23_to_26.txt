@@ -1,0 +1,248 @@
+NIST's ECC params
+4 views
+Roger Schlafly's profile photo
+Roger Schlafly
+unread,
+23/07/1999
+to
+Greg wrote in message <7navr1$1vp$1...@nnrp1.deja.com>...
+>Here is a sample of NIST's Elliptical Curve Crypto parameters:
+>Is the "a" param the coefficient for the x^1 and the "b" param the
+>coefficent for the X^0 term?
+Yes, but in characteristic 2 there are x^2 and x^0 terms.
+
+
+>What is the difference between a K-xxx curve and a B-xxx curve?
+
+The K-xxx curves are Koblitz curves.
+
+>Why are there different "r"'s for the two different curves?
+
+Order of the curve. Each curve has a different order. 2 bases for the
+same curve have the same order.
+
+
+>And if G_ is the base point, then why is there a base point defined for
+>the K-xxx curve and then again for each polynomial basis curve?
+
+The K curves have nothing to do with the B curves. When there is a
+choice of basis, the generator looks different with respect to each
+basis.
+
+
+>Democracy is the male majority legalizing rape.
+>UN Security Council = Democracy in Action - there is no appeal.
+>Welcome to the New World Order.
+>The US is not a democracy - US Constitution Article IV Section 4.
+
+(Goofy signature. Females have a majority in the US and the world.
+There is no appeal from the UN, but it can be ignored as recently
+happend in the NATO war against Serbia and Kosovo.)
+
+
+
+Greg's profile photo
+Greg
+unread,
+24/07/1999
+to
+Here is a sample of NIST's Elliptical Curve Crypto parameters:
+
+Curve K-163
+a= 1
+r= 5846006549323611672814741753598448348329118574063
+G_x= 7 fde7c498 55ceb00d bd1a0103 1b46ea59 572fa7c2
+G_y= 3 cc314ada 05d68f5b c68a03fa 2a515326 76976740
+
+Curve B-163
+r= 5846006549323611672814742442876390689256843201587
+
+Normal Basis:
+s= 85e25bfe 5c86226c db12016f 7553f9d0 e693a268
+b= 6 645f3cac f1638e13 9c6cd13e f61734fb c9e3d9fb
+G_x= 0 311103c1 7167564a ce77ccb0 9c681f88 6ba54ee8
+G_y= 3 33ac13c6 447f2e67 613bf700 9daf98c8 7bb50c7f
+
+ANSI X9.62 Polynomial Basis:
+b= 7 91acdbfe b7a7209a 532c75c2 6609cfb1 37f4e3f2
+G_x= 2 5df140c9 7162c9c9 bb4579cf 45851102 61346995
+G_y= 5 508c4662 3d33aa37 9fa5ece8 f893a1f7 f0e90717
+
+IEEE P1363 Polynomial Basis:
+b= 2 0a601907 b8c953ca 1481eb10 512f7874 4a3205fd
+G_x= 3 f0eba162 86a2d57e a0991168 d4994637 e8343e36
+G_y= 0 d51fbc6c 71a0094f a2cdd545 b11c5c0c 797324f1
+
+
+Is the "a" param the coefficient for the x^1 and the "b" param the
+coefficent for the X^0 term?
+
+What is the difference between a K-xxx curve and a B-xxx curve?
+
+Why are there different "r"'s for the two different curves?
+
+And if G_ is the base point, then why is there a base point defined for
+
+
+the K-xxx curve and then again for each polynomial basis curve?
+
+I am ready to implement a curve, but I want to be certain I understand
+these parameters first.
+
+--
+
+
+Democracy is the male majority legalizing rape.
+UN Security Council = Democracy in Action - there is no appeal.
+Welcome to the New World Order.
+The US is not a democracy - US Constitution Article IV Section 4.
+
+
+Sent via Deja.com http://www.deja.com/
+Share what you know. Learn what you don't.
+
+Greg's profile photo
+Greg
+unread,
+25/07/1999
+to
+In article <7nb6ll$lmu$1...@nntp5.atl.mindspring.net>,
+
+"Roger Schlafly" <nospam....@cruzio.com> wrote:
+> Greg wrote in message <7navr1$1vp$1...@nnrp1.deja.com>...
+> >Here is a sample of NIST's Elliptical Curve Crypto parameters:
+> >Is the "a" param the coefficient for the x^1 and the "b" param the
+> >coefficent for the X^0 term?
+>
+> Yes, but in characteristic 2 there are x^2 and x^0 terms.
+Ooops, sorry...
+
+> >What is the difference between a K-xxx curve and a B-xxx curve?
+>
+
+> The K-xxx curves are Koblitz curves.
+
+> >Why are there different "r"'s for the two different curves?
+>
+
+
+> Order of the curve. Each curve has a different order. 2 bases for the
+> same curve have the same order.
+>
+
+> >And if G_ is the base point, then why is there a base point defined
+for
+> >the K-xxx curve and then again for each polynomial basis curve?
+>
+
+> The K curves have nothing to do with the B curves. When there is a
+> choice of basis, the generator looks different with respect to each
+> basis.
+
+I still don't follow. So a K curve is a Koblitz curve. But what does
+that make a B curve? And when you say, "generator", is that the same
+as a base point, or is it something else entirely?
+
+I have put together an elliptical curve crypto package that can use any
+bit size I want. The parts I still have to work out bugs in are the
+parts dealing with embedding data onto a curve. But given a base point
+and a private key, I can form a public key, and I have created shared
+secrets. I want to work with the largest curves that are listed by
+NIST to see if my software has any problems with the larger curves
+(that is, for those parts I know should be working).
+
+So if "r" is the order of a curve, how do I find a prime polynomial for
+the curve, or does it not matter much? Should I (and I assume I
+should) be using "r" to find the prime poly?
+
+BTW, I implemented only polynomial basis for F2n fields. I don't
+understand any of the math for ONB and I did not want to try Fp ECs yet.
+
+
+>
+> >Democracy is the male majority legalizing rape.
+> >UN Security Council = Democracy in Action - there is no appeal.
+> >Welcome to the New World Order.
+> >The US is not a democracy - US Constitution Article IV Section 4.
+>
+
+> (Goofy signature.
+
+Thanks... :) Another way of saying it is Democracy is two wolves and a
+lamb deciding lunch.
+
+while I know that the UN seems to have no staying power, you have to
+admit that when they want to bully a small state, there really is no
+appeal for that state on the grounds of law.
+
+While it seems virtuous and benevolent thus far (e.g.- Iraq), history
+shows that this type of power always leads to tyranny. What my
+signature is trying to point out is that a republic (that's America) is
+law over man. Democracy is man over law.
+
+In the latter case, the minority has no rights that are protected by
+law because man is superior to law and can strip those rights away with
+a majority vote.
+
+This is simply my little public service to help remind people that they
+live in a republic and should not desire a democracy...
+
+Greg's profile photo
+Greg
+unread,
+26/07/1999
+to
+In article <7nb6ll$lmu$1...@nntp5.atl.mindspring.net>,
+"Roger Schlafly" <nospam....@cruzio.com> wrote:
+> Greg wrote in message <7navr1$1vp$1...@nnrp1.deja.com>...
+> >Here is a sample of NIST's Elliptical Curve Crypto parameters:
+> >Is the "a" param the coefficient for the x^1 and the "b" param the
+> >coefficent for the X^0 term?
+>
+> Yes, but in characteristic 2 there are x^2 and x^0 terms.
+>
+> >What is the difference between a K-xxx curve and a B-xxx curve?
+>
+> The K-xxx curves are Koblitz curves.
+>
+> >Why are there different "r"'s for the two different curves?
+>
+> Order of the curve. Each curve has a different order. 2 bases for the
+> same curve have the same order.
+>
+> >And if G_ is the base point, then why is there a base point defined
+for
+> >the K-xxx curve and then again for each polynomial basis curve?
+>
+> The K curves have nothing to do with the B curves. When there is a
+> choice of basis, the generator looks different with respect to each
+> basis.
+
+I have looked at other data and concluded:
+
+"r" is the largest prime factor of the curve's order, which is
+important for strength of security.
+
+I still understand that a & b are coefficients.
+
+G_ is the base point that is recommended?!
+
+s is a seed for ONB.
+
+That a prime polynomial is not specified, so you can use any that you
+want. I choose to look for the first prime polynomial with order that
+is the same as the field size.
+
+If anyone has any information to show me I am wrong, please let me know
+here or at gr...@ciphermax.com.
+
+
+--
+
+
+Democracy is the male majority legalizing rape.
+UN Security Council = Democracy in Action - there is no appeal.
+Welcome to the New World Order.
+The US is not a democracy - US Constitution Article IV Section 4.
+
+Criminals make Crime. Armies make Tyranny.

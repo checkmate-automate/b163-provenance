@@ -1,0 +1,37 @@
+# Findings and confidence
+
+**Established (reproducible from this folder)**
+- The nine other NIST curve seeds are lrand48 output at Anthropic's clock values and candidate indices with no RNG consumption between candidates (`generators/nistgen.c`). Reproduction of Anthropic.
+- B-163's five 32-bit words have top bits 1,0,1,0,1 and no zero byte; raw lrand48 words under the binary pipeline's packing have bit 31 clear. B-163 is not raw lrand48 output under that packing at any clock or index, nor under the 16/32/64-bit layouts tested.
+- B-163's seed expands to its published b under the normal-basis construction (`common/audit.py`, results.csv).
+- B-163's seed, b and G as quoted on sci.crypt on 24 Jul 1999 equal the July values after basis conversion; the K-163 base point in the same post is valid only when read in normal basis and was unlabelled (`editions/`). That the post quotes the June edition is a strong inference (the K-163 point and the multi-basis layout are absent from July), not a statement in the post.
+- The first three April 1998 binary sessions could not have run sequentially under a point-counting cost model rising with field size, so sessions overlapped (`sessions/launch_timing.py`); no timestamp bounds the B-571 session.
+- The X9.62-basis row quoted on 24 Jul 1999 is the P1363 point under the unique field isomorphism that also maps the coefficients, constructed independently of any curve value (`editions/iso_check.py`).
+- No ECDSA algorithm validation existed before October 2004; the first three certificates all test B-163 (`docs/validation_record.md`).
+
+- B-163 is absent from the 20 Sep 1998 X9.62 draft, whose 163-bit examples are Certicom's three MinghuaQu-seeded curves, and from the 8 Jan 1999 X9.63 draft, which has no examples; it is published by X9.63-2001 as a verifiably-random example without the normal-basis note (E021–E023).
+
+- The seed's expansion read directly in polynomial basis is an invalid curve; the type-4 GNB step is required (`generators/seed_validity_tests.py`). X9.63-2001's description is incomplete as written. The same gap runs through NIST's own text: FIPS 186-2 App. 6.6 step 7 / 6.7 step 6 and FIPS 186-4 D.7 step 7 / D.8 step 6 define b (resp. c) from the bit string h without naming a basis; the only cue is the parameter listing, which places the seed and "b (i.e., the output of the SHA-1 based algorithm)" under the normal-basis heading (July 1999 document, FIPS 186-2, FIPS 186-4 D.1.3). SEC 2 (v1 2000, v2 2010) states it outright for every sect*r curve ("selected from S as specified in ANSI X9.62 in normal basis representation and converted into polynomial basis representation"); Johnson–Menezes CORR 99-34 §10.2.3 (E030) states it in Aug 1999. NIST's procedure text was corrected only in SP 800-186 (draft Oct 2019, final Feb 2023): C.3.3 step 7 / C.3.4 step 6 read "the element of GF(2^m) which is represented by the bit string h in the Gaussian Normal Basis (see G.3.1)" — by which time the binary curves were deprecated. Whether ANSI X9.62-2005 or X9.63-2011 amended the example text is not established here (neither document is held).
+- An increment-on-failure generator is consistent with B-163 (nearest acceptable seed below is seed−182); its start would lie in [seed−181, seed]. All round-3 hash tests match on 18 bytes to cover that window.
+- No B-curve base point or cofactor-2 preimage, in either basis, shows the lrand48 fingerprint; the base points of all five came from a different process (`basepoints/sibling_basepoint_fingerprints.py`).
+
+**Negative results (controls pass; B-163 negative)**
+- All generator families, windows and post-processing variants in README sections 2–3.
+- Hashed generator output at any clock second between the April 1998 batch and the June 1999 release (drand48 and glibc random(), six packings, full and halved clock), SHA-1 chains and increments from the entire seed corpus, date-string hashes, and unaligned chunkings with reversals: all negative with controls found (README section 2, 27 Dec 2026).
+- Second round (28 Dec 2026): prefix-only lattices with the tail free; SHA-0/RIPEMD-160/MD5-prefix of generator output and binary time inputs; binary-packing candidates to depth 300 at every halved-clock value in the window; chains from the June-edition values, 163-bit truncations and the worked-example scalar corpus; self-referential hashes of the NIST texts. All negative with controls found.
+- No scan origin for B-163's G or its cofactor-2 preimages in either basis (`basepoints/scan_origin.py`).
+- Fourth round (28 Dec 2026, `generators/round4/`): stride-d increment models (every surviving start window is inside the 18-byte match); sibling seeds read naively and at 163 bits (all invalid); the NB convention is the same for all five B-curves; the seed through NB↔poly conversion shows no lrand48 structure; the seed as an x-coordinate on the six 163-bit curves has no small-multiple relation to any base point; no B-curve base point, half- or quarter-point is a hash of the seed or a FreeLIP direct x; the June K-163 point has no fingerprint, scan origin or relation to Certicom's point; the seed validates at none of the classic ONB sizes 155–233 (B-233 control passes); hashes of combinations of sibling values and of the first 500,000 candidates of every known session, 18-byte window, are negative with controls found.
+
+- Fifth round (28 Dec 2026, `generators/round5/`): the seed validates only under NIST's reading (a=0 gives no prime cofactor-2 or -4 order); no corpus seed is a hash chain of B-163 or within 2²⁴ of it; Park–Miller/Lehmer LCGs (ten multipliers, word and truncated models), FIPS 186 App. 3.1/3.2 with test keys and time (App. 5 control passes), Java SHA1PRNG setSeed(long) with Unix times, Numerical Recipes ran0–3, Python 1.5.2 whrandom (whole time-seeded state space) are all negative with controls found; the h ≤ 4 relaxation is vacuous for trace-1 curves. The SSLeay 0.9.2b md_rand model is negative only under a zero-stack assumption and without a check against the original build.
+
+- FreeLIP base-point recipe swept wide (`basepoints/freelip/`): no NIST binary base point, half- or quarter-point, in either basis, under low/high/polynomial readings, for seeds < 2^26; no P-224..P-521 base point for seeds < 2^22. All six published FreeLIP base points reproduce as controls. Anthropic's two open base-point questions are not answered by a wider search of their own recipe.
+
+**Inferences (stated as such)**
+- B-163 has a generation history distinct from B-233..B-571. Moderate confidence: rests on the packing signature plus the exhaustive negative searches.
+- B-163 was not produced by the April 1998 batch that produced the other four binary seeds. Moderate confidence: depends on the performance model in `launch_timing.py` and the simulated window.
+- NIST released the first edition on Tuesday 8 Jun 1999 (Certicom press release of 14 Jun 1999, E026). The confirmed documentary upper bound on B-163's creation is therefore 8 Jun 1999 if the sci.crypt post of 24 Jul quotes that edition, and 24 Jul 1999 otherwise (E001b). The X9.63-2001 attestation, the June 1999 Certicom press release and the August 1999 NIST production file are all consistent with B-163 being in the first edition. No lower bound beyond the April 1998 sessions' independence from it.
+
+**Not established**
+- Who generated B-163, when, with what, or why a different process was used.
+- Any security consequence of the difference.
+- Randomness of the seed: no structure was detected; that is not a proof.

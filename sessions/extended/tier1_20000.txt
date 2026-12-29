@@ -1,0 +1,22 @@
+p192 residue candidates 10042
+p224 residue candidates 10067
+p256 residue candidates 10127
+p384 residue candidates 10025
+p521 residue candidates 9991
+
+feature | reject values | accept values | population freq of the reject value(s)
+b<p/2                rej=True,True,True,False   acc=True,True,True,False,True  pop={'True': '0.000', 'False': '0.000'}
+b_odd                rej=0,1,0,1                acc=1,1,1,1,0                  pop={'0': '0.000', '1': '0.000'}
+b_top_byte_zero      rej=False,False,False,False acc=False,False,False,False,False pop={'False': '0.000'}
+c_top_bit            rej=1,0,1,0                acc=0,1,1,1,1                  pop={'0': '0.000', '1': '0.000'}
+b_mod3               rej=2,0,2,0                acc=0,0,2,2,2                  pop={'0': '0.000', '2': '0.000'}
+b_mod5               rej=1,0,4,0                acc=0,2,1,0,4                  pop={'0': '0.000', '1': '0.000', '2': '0.000', '4': '0.000'}
+hw(b)_bucket         rej=3,4,4,4                acc=3,4,4,3,3                  pop={'3': '0.000', '4': '0.000'}
+r<p/2                rej=False,False,True,False acc=True,True,True,True,True   pop={'True': '0.000', 'False': '0.000'}
+sha1_first_byte_msb  rej=1,0,1,1                acc=0,0,0,0,0                  pop={'0': '0.000', '1': '0.000'}
+seed_has_zero_byte   rej=False,False,True,False acc=False,False,False,True,True pop={'True': '0.000', 'False': '0.000'}
+seed_top_byte        rej=208,24,60,80           acc=48,189,196,163,208         pop={'196': '0.000', '24': '0.000', '163': '0.000', '48': '0.000', '208': '0.000', '80': '0.000', '189': '0.000', '60': '0.000'}
+disc_zero            rej=False,False,False,False acc=False,False,False,False,False pop={'False': '0.000'}
+k_mod2               rej=1,1,0,0                acc=1,0,0,0,0                  pop={'0': '0.000', '1': '0.000'}
+k_mod3               rej=0,0,0,0                acc=1,0,0,0,2                  pop={'0': '0.000', '1': '0.000', '2': '0.000'}
+k_mod4               rej=1,1,0,0                acc=3,2,2,0,0                  pop={'0': '0.000', '1': '0.000', '3': '0.000', '2': '0.000'}

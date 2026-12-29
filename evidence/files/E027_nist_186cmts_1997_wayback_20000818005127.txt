@@ -1,0 +1,1666 @@
+Found archived version of http://csrc.nist.gov/encryption/186cmts.txt
+
+Archived URL: https://web.archive.org/web/20000818005127id_/http://csrc.nist.gov/encryption/186cmts.txt
+Timestamp: 20000818005127
+Available: Yes
+
+Content-Type: text/plain
+
+--- BEGIN UNTRUSTED ARCHIVED CONTENT ---
+Comments on the proposed revision to FIPS 186, Digital Signature Standard.
+(All of the following were received by e-mail.  Comments received in
+hardcopy format are not included here.)
+
+==================================
+
+Date: Wed, 28 May 1997 23:33:15 -0800
+From: rschlafly@attmail.com (Roger  Schlafly)
+Subject: DSS revision
+To: fips186@nist.gov, keyex@nist.gov
+
+
+Director
+Information Technology Laboratory
+Key Agreement/Exchange FIPS
+A231 Technology Building, NIST
+Gaithersburg, Md. 20899-0001
+
+Dear Sirs,
+
+This is a comment on the digital signature announcement, and
+the key agreement and exchange announcement.
+
+
+>    Algorithms approved for inclusion shall be either: (1) Freely 
+>available or (2) available under terms consistent with the American
+>National Standards Institute (ANSI) patent policy.
+
+I believe that Diffie-Hellman and elliptic curve techniques meet
+this requirement, but not RSA.  I therefore object to RSA being
+considered for a NIST standard.
+
+RSA technology is claimed in US Patent 4,405,829, controlled by
+RSA Data Security Inc. ("RSADSI").  RSADSI refuses to license the
+patent for certain applications which do not fit into its
+business model.
+
+When I asked RSADSI if I could get a license for a toolkit
+product, it explained:
+
+   RSA's basic business is creating toolkit products; that is how
+   we make our living.  We ensure that a multitude of end user
+   applications using the patented technology are available by
+   our licensing both toolkits and the patent.  We will continue
+   to negotiate licenses that enable others to create end user
+   products in this manner, but we will not license you to make a
+   toolkit product.  [September 18, 1996 letter from Paul O.
+   Livesay, Director of Legal Affairs, RSADSI.]
+
+In other words, it will not license competitors.
+
+Furthermore, it is not possible for my customers to get licenses
+either.  RSADSI's proposed patent license (which used to be posted
+publicly on its web page) includes a provision that the licensee not
+use software from another supplier.
+
+RSADSI's licensing policy is also highly discriminatory.  Some
+strategic allies (such as Netscape) pay no royalties, while
+others have to pay a per-user royalty.
+
+Let me know if you need additional information.
+
+Roger Schlafly
+phone: 408-476-3550
+US Mail: PO Box 1680, Soquel, CA 95073 USA
+Internet: schlafly@cruzio.com
+
+
+===========
+
+From: Tom Dunigan ORNL 423-576-2522 <dunigan@thdsun.epm.ornl.gov>
+To: keyex@nist.gov
+Subject: NIST Digital Signature Standard
+
+I highly recommend that NIST support other digital signature
+algorithms (RSA, ECC).  Most of the crypto code being developed
+today is flexible enough to support/negotiate one or more signing,
+hashing, and encrypting algorithms.  Under the current NIST guidelines,
+we (DOE) are prevented from using several commercially available
+security products because they don't happen to use DES/SHA/DSA.
+Standardizing a key exchange algorithm/protocol would also be
+beneficial.  Diffie-Helman is found in many products and in
+the developing IPsec key managment specifications.
+
+thanks
+tom
+
+
+  Tom Dunigan                ____     _____     ____   __    ___
+  MS 6367, Bldg. 6012       /___/ \  /____/ \  /___/\ /_ /| /_ /|       
+  Oak Ridge National Lab   / __ \ /||  __ \ /| |   \ \| | | | | |      
+  Oak Ridge, TN 37831     / /  \ |/ | |__) |/\ | |\ \ | | | | | |__    
+  Tel: (423) 576-2522     \ \__/ /  |  ___ \  || | \ \| | | | |/__ /|
+  Fax: (423) 574-0680      \____/   |_|/  \_\/ |_|/ \___|/  |_____|/  
+  e-mail: thd@ornl.gov     
+  http://www.epm.ornl.gov/~dunigan
+  PGP key fingerprint: 77 ED A5 60 18 36 90 32 F6 EB 71 A8 6D FD 98 55
+
+
+===========
+
+Date: Tue, 03 Jun 1997 08:17:47 -0700 (PDT)
+Date-warning: Date header was inserted by pnl.gov
+From: greg@pnl.gov (Greg Chartrand)
+Subject: Comments on revision to FIPS 186
+X-Sender: d3h887@pnl.gov
+To: fips186@nist.gov
+
+To: Director Information Technology Lab.
+
+From: Greg Chartrand - Pacific Northwest National Lab.
+
+
+In regard to encryption used with the validation of digital signatures, it
+is essential that it be a non-escrow algorithm like RSA.  It should be
+obvious that the Internet community has rejected all use of key escrow
+encryption. The deployment of digital signatures is too important to the
+growth of Internet related industries and applications to delay deployment
+by introducing the key escrow issue once again.
+
+Sincerely,
+Greg Chartrand
+
+
+ -----------------------------------------------------------------
+| Greg Chartrand    _/_/       _/_/     _/_/   _/_/  (509)372-4974|
+|    Pacific      _/         _/   _/  _/     _/                   |
+|    Northwest   _/  _/_/_/ _/_/_/   _/_/_/ _/  _/_/_/            |
+|    National    _/    _/  _/   _/  _/      _/    _/              |
+|    Laboratory   _/_/_/  _/     _/ _/_/_/   _/_/_/  GREG@PNL.GOV |
+|  P.O.Box 999                                        FAX-        |
+|  Richland, Wa. 99352          USA                   509.372.4983|
+ -----------------------------------------------------------------
+
+
+===========
+
+From: Larry Layten <larry@ljl.com>
+To: "'fips186@nist.gov'" <fips186@nist.gov>
+Subject: Comments on Proposed FIPS 186 Changes
+Date: Sun, 8 Jun 1997 13:01:58 -0500
+Encoding: 93 TEXT
+
+To: FIPS186@nist.gov
+
+Subject: Comments on Proposed changes to FIPS 186
+
+To whom it may concern,
+
+LJL Enterprises, Inc. has been developing security
+software for the past five years. We first started out 
+in the US Military environment, and are now actively 
+pursuing the commercial marketplace. I have attached my 
+comments on your announced intentions to include more 
+digital signature techniques in FIPS 186. If you have 
+any questions about any of the items below, or if I can 
+be of any assistance, please feel free to contact me.
+
+
+Thanks,
+Lawrence J. Layten
+President
+LJL Enterprises, Inc.
+4825 University Square
+Suite 6
+Huntsville AL  35816
+Phone:	(205) 830-8991
+Fax:	(205) 859-5702
+email:	larry@ljl.com
+
+ ------------------
+ATTACHMENT: Comments on proposed changes to FIPS 186.
+
+1. I believe that one of the major purposes of the 
+FIPS 186 is to allow the interoperability of systems or 
+system components that utilize digital signatures.
+
+In my opinion, having more than one "standard" signature 
+algorithm does not increase interoperability, but 
+stymies the effort. If the goal is to allow any entity 
+to validate or sign something from or to any other 
+entity.
+
+2. DSS is as robust and secure a system as any of the 
+alternatives that are currently available. 
+
+3. DSS supports the goal of having a digital signature 
+that anyone can use and support. This means that anyone 
+can validate a signature created using this standard. 
+The major advantage of the current DSS standard is that 
+it is not encumbered by patents which may preclude 
+utilization in some packages. 
+
+4. Since you first published the FIPS 186, companies 
+have been building systems to comply with the standard. 
+(Even the new RSA BSAFE library now includes both SHA-1 
+and DSA.) Some have spent a considerable sum of money 
+in support of FIPS 186. I am seeing more and more 
+interest and activity in PKCS systems built with 
+certificates based on FIPS 186.
+
+Now, is not the time to relax the standards that you 
+have in place. The process is working.
+
+5. More than one signature standard will cause 
+interoperability problems. 
+
+It will mean that those companies that do not have 
+[patent] rights to use ALL of the approved signature 
+mechanisms, will not be able to validate the 
+signatures. 
+
+6. Since NIST holds the patent to DSS and is providing 
+it at no cost, anyone can implement it into their 
+products without worrying about licensing issues or 
+extra charges that ultimately get pushed to the end 
+users. 
+
+RSA's licensing requirements are so stringent that 
+some companies (especially smaller ones) can not in 
+good faith even fill out the initial application. 
+This means that there are going to be some products 
+that may not support a method of verifying a 
+signature - if RSA is included into the standard.
+
+7. I believe that one criteria for a good Digital 
+Signature mechanism is that it be separate from any 
+encryption capabilities. DSS meets this criteria.  This 
+supports the goals of Law Enforcement Agencies (both 
+foreign and US) in that it allows the implementation of 
+digital signature technology without providing a 
+mechanism to encrypt. This facilitates the export of 
+digital signature (only) products from the US as well as 
+import of products into foreign countries.
+
+
+===========
+
+Date: Wed, 30 Jul 1997 16:46:28 -0400
+X-Sender: djohnson@certicom.com
+To: FIPS186@nist.gov
+From: "Don B. Johnson" <djohnson@certicom.ca>
+Subject: FIPS 186 proposed revision
+
+Director, Information Technology Laboratory,
+
+I commend NIST for announcing plans to revise FIPS 186, DSS, to potentially
+include RSA and EC technologies.
+
+My recommendations with rationale follow:
+
+1. RSA and elliptic curve digital signature algorithms have different
+attributes.
+Some of these different attributes are patent coverage, licensing fees, key
+generation performance, signature generation performance, signature
+verification performance, implementation size, key size, signature size and
+whether the signature generation algorithm is deterministic or not. To
+ensure that the best choice (perhaps the olny choice) is available for a
+particular solution, both RSA and elliptic curve methods should be included
+in the revised FIPS 186.
+
+2. The basis for the specifications of the algorithms should be the draft
+ANSI X9.31 rDSA and X9.62 ECDSA standards.  X9.31 was adapted from ISO
+9796-2 and X9.62 was adapted from IEEE P1363.  These have been developed
+using the ANSI consensus process and represent very high levels of security;
+essentially, for what they do, they represent the best we know how to do 
+today.
+
+3. By conforming to X9.31 and X9.62, it is expected that an implementation
+will also conform to IEEE P1363 and ISO 14888-3, although the reverse is not
+the case.  This is because X9.31 and X9.62 go into more detail in their
+specification of what is required to conform, particularly in regards to
+security requirements.
+
+4. X9.31 and X9.62, as well as X9.30 (DSA) will have well-thought-out
+conformance tests specified in an ANSI X9 Technical Guideline which is
+currently being drafted.
+
+5. For very high security applications, X9.62 specifies optional procedures
+that allow anyone to validate a set of public system parameters and/or
+validate a public key to ensure that it actually possesses the arithmetic
+properties it should possess.
+
+
+Regards, Don B. Johnson, Director of Standards, Certicom
+Don B. Johnson  email:djohnson@certicom.com  Vox:703-367-0414
+Check out http://www.certicom.com for Java elliptic curve experiments.
+
+
+=============
+
+Date: Fri, 01 Aug 1997 08:51:00 -0400
+From: Paul Raines <Paul.Raines@ny.frb.org>
+Subject: Comments on FIPS Federal Register Announcements
+To: fips186@nist.gov, keyex@nist.gov
+
+I am writing in response to your Federal Register announcement dtd
+5/13/97 which requests comments on NIST's proposed upgrades to the
+FIPS 186 standard and developing a new FIPS standard for public key
+based cryptographic key agreement and exchange.
+
+I believe it is critical that NIST include in its standards support for both
+RSA and Elliptic Curve Cryptography.  The former cryptographic
+algorithm has gained widespread industry acceptance and is close to
+becoming a de facto standard.  The latter algorithm has very obvious
+technical advantages.  Namely, the encryption processes are done much
+faster and the smaller key size is ideal for limited bandwidth applications
+(e.g. smart cards).  It is currently being considered as a standard by
+IEEE.   For these reasons, I believe NIST should include these algorithms
+in any future standards and do so in a way that would be royalty-free to
+the public.
+
+For key exchange mechanisms, I believe NIST should examine both the
+RSA and Diffie-Hellman methods of exchanging the session encryption
+key.  For the actual session key algorithm, I feel NIST should give strong
+consideration to triple DES as a follow-on to single DES.  
+
+If you have any questions about anything I have written or need to
+contact me, my phone number is 212-720-7657.
+
+Sincerely,
+
+Paul Raines
+Vice President
+Electronic Security
+Federal Reserve Bank of New York
+
+
+===========
+
+X-Sender: sergio@exchsvr1.entegrity.com
+Date: Thu, 07 Aug 1997 17:32:47 +0200
+To: FIPS186@nist.gov
+From: Sergio Faissol <sergio@entegrity.com>
+Subject: Digital Signature RFC
+Cc: john@entegrity.com, dave@entegrity.com
+
+To: Director, Information Technology Laboratory,  NIST
+
+Entegrity Solutions Corporation is a software company providing a
+comprehensive framework of products and services utilizing strong public
+key encryption and digital certificate technology to integrate security
+into the global enterprise.
+ 
+We believe that the FIPS 186 document on digital signatures should include
+standards for the use of Elliptic Curve Cryptosystems.  In our view, this
+technology has the highest strength-per-bit of any public-key cryptographic
+technique available today. We are planning to use this technology in
+products targeting several environments, including smart cards,
+authentication products, and electronic commerce related applications.
+
+Open competition of several strong cryptographic algorithms is critical to
+perpetuating a competitive market in these technologies.  ECC appears to be
+among the most competitive of these technologies and should be included.
+We further advocate that any truly secure data system will require the use
+of hardware based cryptography.  In order to meet this requirement in a
+cost-effective way we need to be able to provide hardware solutions that
+are fast, small and inexpensive. It has been demonstrated in prototype
+environments that ECC can provide significant advantages in this area.
+ 
+Regards,
+
+Sergio Faissol 				Voice: +1 (408) 487-8600 x112
+V.P. Worldwide Product Development	FAX:   +1 (408) 487-8610	
+Entegrity Solutions Corp.      		E-mail: sergio@entegrity.com
+2077 Gateway Pl, Suite 200 		http://www.entegrity.com
+San Jose, CA  95110  USA
+
+
+===========
+
+Return-Path: fcsm-request@csmes.ncsl.nist.gov
+From: jack.garnish@ssa.gov
+Date: Wed, 16 Jul 97 13:42:35 -0500
+To: <elaine.frye@nist.gov>, <fcsm@nist.gov>
+Cc: <joan.hash@s3abac8.ssa.gov>
+Subject: Resend of previous message --
+
+
+
+
+          The Social Security Administration supports the proposed
+          expansion of the digital signiture standard, and strongly
+          endorses the specific mention of both RSA and Elliptic Curve
+          Cryptography.
+
+                                   Jack Garnish
+                                            for Joan Hash
+
+
+
+===========
+
+From: Jim Bidzos <jim@RSA.COM>
+To: "'fips186@nist.gov'" <fips186@nist.gov>
+Subject: Revision of FIPS 186
+Date: Sat, 9 Aug 1997 12:55:46 -0700
+
+
+August 11, 1997
+
+Director, Information Technology Laboratory
+Planned Revision to FIPS 186
+A231 Technology Building
+NIST
+Gaithersburg, Md. 20899-0001
+<fips186@nist.gov>
+
+Dear Director:
+
+I am pleased to see NIST's announcement that it is planning to develop a
+proposed revision to Federal Information Processing Standard 186, Digital
+Signature Standard. This announcement is very important to both government
+and commercial use of cryptography.
+
+As a major supplier of cryptographic technology to most of the US software
+and semiconductor sectors, we ask NIST to factor the following items in to
+your decision-making process.
+
+First, industry has reached a state of great knowledge and refinement in the
+use of the RSA method in a broad variety of mission critical applications.
+With over 100 million RSA implementations in use worldwide, this refinement
+is demonstrated both in the outstanding record of unbroken security that
+RSA-based products have achieved, as well as the sophistication, refinement,
+and breadth of knowledge possessed by the software development community in
+applying RSA technology lawfully and securely.  Many of today's security
+innovations, for example OAEP for pre-formatting of data prior to encryption,
+are being created specifically to optimize the application of RSA.
+Similarly, there is widespread implementation capability for RSA technology
+in semiconductor facilities in every major silicon producing country. 
+
+This maturity of knowledge is part of what gives both industry and customers
+confidence in products that use RSA technology.  We hope that you give due
+reference to real-world strength demonstrated over time in your specification
+of particular algorithms and recommendations as to when and how to apply
+them.  Industry and government alike will welcome a revision to the FIPS that
+allows them to use commercially successful products.
+
+Secondly, hundreds of major US companies have developed substantial
+infrastructure designed to support the deployment of RSA-based products,
+including IBM, Microsoft, Oracle, Netscape, Microsoft, Tandem, DEC, HP, Sun,
+and Cisco.   Their products and services are in use in all aspects of
+American business - from finance, to electronic mail, EDI, and electronic
+commerce. Public confidence in the RSA method is at the root of much of the
+competitiveness and success that US products have had in these arenas.  
+
+A mature infrastructure exists to support the use of RSA technology.
+Companies such Verisign, GTE, IBM, and many others, offer commercial
+certification services. Agencies in the government would benefit enormously
+from the ability to legitimately take advantage of this public-key
+infrastructure. 
+
+We believe this FIPS should take care to accurately reinforce the public's
+confidence in RSA's technical strength and status as a de facto standard. So
+too, federal agencies, many already utilizing our RSA-based products, would
+benefit from a NIST recognition of the status of the RSA technology as a de
+facto standard in industry. This infrastructure is a valuable national asset,
+and we should seek to protect and endorse it as a part of this revision to
+the FIPS.
+
+In closing, the US software industry and the nations competitiveness could be
+placed in a precarious position relative to our worldwide partners and
+competitors should this revision to the FIPS fragment or damage the momentum
+that exists in the worldwide market.  We urge NIST to pursue this revision in
+a way that avoids such fragmentation. 
+
+Sincerely,
+
+(signed)
+
+D. James Bidzos
+President
+RSA Data Security, Inc.
+
+
+===========
+
+Date: Sat, 09 Aug 1997 17:17:46 -0700
+From: "Not a Dog!" <no.spam@for.me>
+Organization: Last in, first out (LIFO)
+To: fips186@nist.gov
+Subject: FIPS 186 revision
+
+Hello,
+
+I'd just like to emphasize that "freely available" clause
+in the request for comments.  The "available under terms
+consistent with ANSI patent policy" clause deserves more
+elaboration on your web page.
+
+Specifically, "freely available" appears to exclude the
+use of RSA based signature algorithms (until their patent
+expires), which I see as highly desirable.
+
+Now, it's not clear that the ANSI patent policy also excludes
+such algorithms, but I would expect that it does (and should).
+
+In the US, the RSA patent is NOT available for anything like a
+reasonable cost, as I understand from business negotiations
+that my employer has had with RSA Data Security Inc. (holder
+of the RSA patent).  The net effect is that this one company
+has the power to exclude other companies from markets they
+would prefer to participate in.  The effect of allowing RSA
+based signatures in Federal systems, on a widespread basis,
+would be to funnel undue levels of profit to RSA DSI and to
+exclude the many businesses which cannot accept their very
+high licensing fees.
+
+At this time, the DSA is the only substantial technical
+option to the effective monopoly of RSA DSI.  Unless RSA DSI
+offers general zero cost (or nominal cost:  $1) licenses to
+the RSA patent, they should not be given any sort of official
+status by NIST.
+
+- David Brownell
+  brownell@ix.netcom.com
+
+
+===========
+
+From: john.purcell@gsa.gov
+Date: 11 Aug 97 12:36:00 (-0400)
+Subject: Comments on FR Vol. 62, No. 92 (Digital Signature Standard)
+To: fips186@nist.gov, judith.spencer@gsa.gov, stanley.choffrey@gsa.gov
+
+ 
+     Attached herewith are the comments of the Center for Governmentwide 
+     Security on the Federal Register notice (Vol. 62, No. 92), regarding 
+     the Digital Signature Standard.  The format is Microsoft Word.
+     
+     --  John Purcell
+     for Judith A. Spencer
+     Director, Center for Governmentwide Security
+
+
+ COMMENTS IN RESPONSE TO NOTICES IN FEDERAL REGISTER  VOL. 62, NO. 92, 
+ANNOUNCING PLANS TO DEVELOP A FEDERAL INFORMATION PROCESSING STANDARD 
+FOR PUBLIC-KEY BASED CRYPTOGRAPHIC  KEY AGREEMENT AND EXCHANGE  
+-- RIN 0693-ZA10
+
+                            AND
+
+ANNOUNCING PLANS TO REVISE FEDERAL INFORMATION PROCESSING STANDARD 186, 
+DIGITAL SIGNATURE STANDARD  --  RIN 0693-2A11
+
+The two notices are so closely related in the development of the Federal 
+Security Infrastructure by this office, that we are combining our comments 
+on the two notices. 
+
+In our development effort, we are using vendor products which comply 
+with Federal Information Processing Standard 186, (and other FIPS) 
+with regard to the Digital Signature Standard, the Digital Signature 
+Algorithm, the Secure Hash Algorithm, and the Data Encryption Standard.  
+In doing so, we are relying on the minimum standards for security as 
+published by the National Institute of Standards and Technology, 
+Department of Commerce, pursuant to the Computer Security Act of 1987.
+
+At this time, we see no reason to change our approach, even if the FIPS 
+186 is modifired to incorporate other algorithms.
+
+We do wish to comment on the special needs for security in systems which 
+are intended to transfer funds.  We point out that these systems may 
+require security algorithms stronger than those systems which only convey 
+normal message traffic.  Of course, information that is particularly 
+sensitive may require the same security level as is needed by systems 
+that convey funds.
+
+We are aware that the customer community is already using algorithms other 
+than those specified in the FIPS.  Since interoperability of the algorithms 
+is essential for the usability of the cryptographic products, we are 
+especially concerned that an immediate, high-level effort be mounted to 
+ensure this interoperability.  
+
+Thank you for the opportunity to comment.
+
+
+===========
+
+From: allen.church@gsa.gov
+Date: 11 Aug 97 15:55:00 (-0400)
+Subject: Comments on Plans to Revise FIPS 186
+To: fips186@nist.gov
+cc: larry.wolfe@gsa.gov, marty.wagner@gsa.gov, artch.griffin@gsa.gov,
+        stanley.choffrey@gsa.gov
+
+ 
+     COMMENTS IN RESPONSE TO THE NOTICE IN FEDERAL REGISTER  VOL. 62, NO. 
+     92, ANNOUNCING PLANS TO REVISE FEDERAL INFORMATION PROCESSING STANDARD 
+     186, DIGITAL SIGNATURE STANDARD  --  RIN 0693-2A11
+     
+     TO:  Director
+     Information Technology Laboratory,
+     Technology Building, Room A231,
+     National Institute of Standards and Technology
+     Gaithersburg, MD 20899.
+     [E-Mailed to:  FIPS186@nist.gov]
+     
+     
+     FROM:  Dr. Allen C. Church
+     Office of Governmentwide Policy
+     Information Technology / MK
+     General Services Administration
+     1800 F Street, NW
+     Washington, DC  20405
+     [Allen.Church@gsa.gov]
+     
+     As your notice indicates, you are particularly interested in obtaining 
+     comments on the possibility of including RSA and elliptic curve 
+     technologies within FIPS 186.  
+     
+     From our perspective, it is crucial for NIST to recognize the 
+     immediate need to include RSA (the de facto commercial standard for 
+     digital signature) and the potential future need to include elliptic 
+     curve technology within FIPS 186.  The fact that RSA technology can be 
+     found within numerous commercial off-the-shelf products that are 
+     prevalent in both the private sector and government should dictate 
+     that FIPS 186 be revised to include RSA.  A failure to include 
+     RSA-based digital signature could result in numerous federal agency 
+     waivers being issued in order for agencies to remain compliant with 
+     requirements that stipulate the need for these waivers.  In addition, 
+     inclusion of commercially available security technology, such as RSA 
+     technology, is consistent with the thrust of legislation, introduced 
+     in the House of Representatives (H.R. 1903) by Rep. Connie Morella, 
+     that proposes to revise the Computer Security Act of 1987.  We also 
+     agree with your observation that properly issued X.509 public key 
+     certificates may serve to limit the use of a single key pair for both 
+     digital signature and encryption purposes.
+     
+     Although the elliptic curve algorithm appears to be a very promising 
+     technology for use in digital signatures, there are relatively few 
+     products available that incorporate it.  Perhaps it would be useful to 
+     wait a year before reviewing it for inclusion into FIPS 186.  It seems 
+     premature at this time to create additional interoperability problems 
+     by including an algorithm which currently has a relatively minor 
+     market share.
+
+
+===========
+
+Date: Mon, 11 Aug 1997 11:23:20 -0500
+From: paul g jones <pgjdes@erols.com>
+Reply-To: pgjdes@erols.com
+To: fips186@nist.gov, keyex@nist.gov
+Subject: elliptic curve technology
+
+Gentlemen:
+I stongly recommend that NIST borrow wholesale from the ANSI X9.62and
+ANSI X9.63 when developing the proposed FIPS standards for digital
+signature and the key exchange agreement.  There is no need to revent
+the wheel since the ANSI standards have been developed by and  heavily
+scrutinized by the banking industry and internationally recognized
+cryptographic experts and are also a subset of the IEEE P1363 standard.
+Respectfully,
+Paul G. Jones Major, USAF Retired
+8712 Clydesdale Road
+Springfield, Virginia 22151
+
+
+============
+
+Date: Mon, 11 Aug 97 11:44:26 EST
+From: "John Haines" <jhaines@ios.doi.gov>
+Encoding: 9 Text
+To: FIPS186@nist.gov
+Return-Receipt-To: jhaines@ios.doi.gov
+Subject: Comment on FIPS 186 Revision
+
+     We support expanding the Digital Signature Standard (DSS) to include 
+     more digital signature algorithms, including RSA and Elliptic Curve.  
+     We believe expanding the DSS will provide Federal agencies and 
+     Departments with greater flexibility, consistent with sound security 
+     practices, in the design, implementation, and use of public-key based 
+     digital signature systems.
+     
+     J. Haines
+     Departmental IT Security Manager
+
+
+============
+
+To: FIPS186@nist.gov
+Date: Mon, 11 Aug 1997 12:49:40 -0400
+Subject: Planned Revision to FIPS 186
+
+>From Dr. Scott Vanstone
+
+(See attached file: PlannedRevision.doc)
+
+August 11, 1997
+
+Director, Information Technology Laboratory
+Attn: Planned Revision to FIPS 186
+
+
+
+Certicom supports NIST"s initiative to revise the FIPS 186 document 
+which currently consists solely of the DSS. Since the adoption of this 
+standard five years ago, the need for public-key digital signature 
+technology in various areas has accelerated rapidly and implementers 
+have been working to provide cost-effective solutions. For many 
+environments (e.g. wireless, smart card, PATM's) the current DSS is 
+computationally intensive and requires more bandwidth than one would 
+like to allocate. If electronic commerce is to flourish, it will need 
+to be supported on all platforms including the most constrained. For 
+this reason alone it seems prudent to permit digital signature mechanisms 
+which address this issue. Elliptic curve digital signatures are now widely 
+accepted as a viable alternative to the DSS or RSA. Because elliptic curve 
+cryptosystems provide the most security-per-bit of any known public-key 
+scheme they are ideally suited to the constrained environments mentioned 
+above.
+
+Certicom encourages NIST to include the ECDSA in its revision of FIPS 186. 
+The ECDSA is currently in the draft standards P1363 (IEEE) and ANSI X9.62. 
+Certicom does not hold a patent or a patent filing on the ECDSA and we 
+believe that we were the first organization to propose and to disclose it 
+in the open literature.
+
+
+
+Dr. Scott Vanstone
+
+
+============
+
+X-Sender: lee.k.stanton@postoffice.worldnet.att.net
+Date: Mon, 11 Aug 1997 15:22:34 -0400
+To: FIPS186@nist.gov
+From: Lee Stanton <lee.k.stanton@worldnet.att.net>
+Subject: Planned Revision to FIPS 186
+Cc: cgriffis@v-one.com, cbrook@v-one.com, KNewcomer@v-one.com
+
+Director, Information Technology Laboratory
+National Institute of Standards and Technology
+Gaithersburg, MD 20899
+
+V-ONE Corporation, a vendor of data security products that provide security
+solutions to both private industry and government users, both in the US and
+abroad, respectfully offers these comments on the proposed modification to
+the FIPS 186 Digital Signature Standard.
+
+V-ONE's products primarily support communications security, particularly
+Internet/Intranet TCP/IP protocols.  As markets develop for additional
+product areas, we expect to offer solutions in the areas of Electronic
+Commerce document and messaging security as well.  V-ONE is a member of the
+National Computer Security Association Cryptographic Products Consortium
+with particular interest in the Virtual Private Networks area.  
+
+V-ONE strongly supports the extension of the FIPS 186 standard to include
+both the RSA and EC algorithms.  The decision to exclude RSA in the initial
+release of the standard was extremely counter productive to Federal
+Agencies, since it created artificial barriers to implementation of strong
+authentication capability because industry products were not available and
+there was no market interest in the Federal standard at the time of release
+of the FIPS.  There has been some implementation, but many agencies are
+using RSA based solutions anyway, since that is where the market was and
+has continued in the commercial world.
+
+Incorporation of RSA at this date is late, but still important, since it
+will remove those artificial constraints imposed on practical and rapid
+implementation.  Efficiency is most important in implementing large scale
+security, and RSA performance, particularly in the area of verifying
+digital signatures, is significantly better than the DSA.
+
+Since the FIPS was released, another algorithm based on Elliptic Curves has
+become credible that is significantly more efficient than RSA.  It seems to
+have withstood a reasonable amount of scrutiny, and is becoming accepted to
+provide trustable digital signature functionality.  Since performance and
+strength are of major importance as applications scale up to wide-spread
+use, it seems that EC should be included in the standard, as well.  This is
+particularly true when it is implemented in systems with limited power,
+code size and processing capacity, like smart cards and pagers.  It is also
+vitally important in servers, where large simultaneous user situations
+place processor power limits capacity. 
+
+Therefore, since V-ONE is marketing products to Federal Government Agencies
+and wishes to conform to FIPS standards where ever possible to make it easy
+to be considered in Federal procurements, we would like to see both
+algorithms become standard options for implementation.  Then, the best
+algorithm for the particular security application, can be used without
+concern for what the standard says, only what algorithm is best for the
+particular application.
+
+Comments in the proposed FIPS 186, make Key Recovery an important criteria.
+ V-ONE believes that the language is forcing a solution that may eliminate
+other alternative solutions than the Trusted Third Party model dictated by
+the language in the FIPS.  The real need is for Law Enforcement Agencies to
+have access to the text of a message or file; not to have access to the
+key.  The key should not be the important target; only the message the key
+protects.  V-ONE has proposed a Trusted First Party approach where the
+content of the message can be recovered to satisfy the needs of the Law
+Enforcement Agency, without compromising the security of the sender of the
+message or the integrity of the operator or owner of the system through
+which the message was sent.
+
+Therefore, we would like to suggest a change in the wording that would at
+least provide flexibility in the approach to solve the Law Enforcement
+problem without dictating the method of its solution.  V-ONE's Trusted
+First Party approach preserves the integrity of the operator's system and
+still can provide access to a suspect transmission without the large cost
+and potential risks inherent in a Trusted Third Party solution.  Also,
+forcing the use of two public key pairs with the inherent increase in
+complexity of the system and the increased costs and possible risks of
+exposure, is not a solution that most of the systems users we've talked to
+would be willing to deploy.  
+
+This should have NO BEARING on the specification of the Digital Signature
+Standard anyway.  Digital Signatures are for authentication - NOT PRIVACY.
+
+Thank you for this opportunity to comment.
+
+Sincerely yours,
+Lee K. Stanton, Consultant
+V-ONE Corporation
+20250 Century Boulevard, Suite 300
+Germantown, MD 20874
+(301) 515-5200
+
+
+============
+
+Date: Mon, 11 Aug 1997 15:25:10 -0400
+From: Mike <John.Michael.Williams@Computer.org>
+To: FIPS186@nist.gov
+CC: John.Michael.Williams@Computer.org
+Subject: Include Elliptic Curve Cryptography
+
+As a consultant in information security, I strongly recommend the NIST be 
+inclusive in its consideration of Digital Signature standards, and in 
+particular, the ANSI X9 ECC standards.
+
+John Michael Williams
+6210 Leeke Forest Court
+Bethesda MD 20817
+
+
+===========
+
+From: "Brennan, John-Paul" <jpb1@cdc.gov>
+To: "'FIPS 186 Comment'" <FIPS186@nist.gov>
+Cc: "Seligman, James D." <IMCEAMS-CLFT_OPSIRM1_jds1@cdc.gov>
+Subject: CDC and ATSDR Comments
+Date: Mon, 11 Aug 1997 15:36:00 -0400
+
+These comments are submitted In response to the notice contained in the
+Federal Register of May 13, 1997 (Volume 62, Number 92).
+
+DEPARTMENT OF COMMERCE
+National Institute of Standards and Technology
+Docket No. 960924273-6273-01,  RIN 0693-2A11
+
+Announcing Plans to Revise Federal Information Processing
+Standard 186, Digital Signature Standard
+
+Begin Comments:
+
+As agencies under the Department of Health and Human Services, The
+Centers for Disease Control and Prevention (CDC) and the Agency for
+Toxic Substances and Disease Registry (ATSDR) have need of flexible and
+easy to use commercial products which provide robust encryption in
+support of the protection of confidentiality and of digit signature
+mechanisms.
+
+CDC and ATSDR are still in the exploration phase of defining how
+encryption and encryption-based services can best be integrated into our
+existing systems and procedures.  We desire to purchase commercial
+products that are standards-compliant to meet our needs, consistent with
+the thrust of ITMRA and FASA.  In addition, it appears that the agencies
+have need of both symmetric and non-symmetric key approaches, in order
+to satisfy the full range of issues and situations which staff confront,
+including overseas postings of individuals.
+
+Some commercial products already in use within CDC and ATSDR have an
+encryption function, many of these are based on RSA or PGP foundations.
+
+Given experience to date, there is strong interest within the agencies
+that the RSA approach to encryption and encryption-based services be
+formally declared as an option for agency use without need of waiver.
+In addition, it is felt that the use of PGP- and elliptic curve-based
+products would strengthen the agencies' options in the procurement of
+COTS to meet existing and anticipated needs.
+
+End Comments
+
+John-Paul Brennan
+Sr. Information Systems Security Officer
+Centers for Disease Control and Prevention
+1600 Clifton Road, N.E. (M/S E-11)
+Atlanta, Georgia 30333
+
+Voice:	(404) 639-0453
+Fax:	(404) 639-0445
+E-mail:	jpb1@cdc.gov
+
+
+============
+
+X-Authentication-Warning: sleepy.usdoj.gov: tenore owned process doing -bs
+Date: Mon, 11 Aug 1997 16:01:05 -0400 (EDT)
+From: Luigi Tenore <tenore@justice.usdoj.gov>
+To: fips186@nist.gov
+cc: cstl1@clark.net
+Subject: Comments to FIPS 186
+
+The purpose of this EMAIL is to provide comments on the proposed revision
+to FIPS 186, Digital Signature Standard.
+
+Please be advised that I concur with the proposed FIPS 186 revision and
+support the approval of RSA and elliptic curve based cryptography for
+Government use.  From a technical standpoint, my support for RSA and
+elliptic curve is based on the draft IEEE P1363 public key cryptography
+standard.  The approval of additional algorithms (other than DSA) for
+digital signature will increase the number of products that can be
+considered for Department of Justice use and facilitate the cost effective
+use of COTS products.
+
+Wayne Bavry, DOJ/JMD/IRM/IMSS through
+Luigi Tenore, DOJ/JMD/IRM/IMSS for
+
+Jerry Ormaner
+Assistant Director
+DOJ/JMD/IRM
+Information Management and 
+Security Staff
+
+
+============
+
+From: Burt Kaliski <burt@RSA.COM>
+To: "'fips186@nist.gov'" <fips186@nist.gov>
+Subject: Comments on planned revision to FIPS 186
+Date: Mon, 11 Aug 1997 13:20:06 -0700
+
+August 11, 1997
+
+Director, Information Technology Laboratory
+Planned Revision to FIPS 186
+A231 Technology Building
+NIST
+Gaithersburg, Md. 20899-0001
+<fips186@nist.gov>
+
+Dear Director:
+
+RSA Laboratories is pleased to note NIST's announcement that it is
+planning to develop a proposed revision to Federal Information
+Processing Standard 186, Digital Signature Standard. This announcement
+is very timely, and we would like to offer some comments in support of
+the effort.
+
+(These comments reflect the position of RSA Laboratories and RSA Data
+Security, of which RSA Laboratories is a division; they are independent
+of those the author submitted earlier this summer as chair of IEEE
+P1363.)
+
+NIST's plan to revise FIPS 186 is an important step in promoting
+information security in industry and government alike. The intention
+expressed in the announcement to offer government users a choice between
+the current Digital Signature Algorithm (DSA) and alternatives such as
+RSA and elliptic-curve algorithms provides a degree of flexibility that
+will encourage further implementation of security techniques, making
+security the central issue, not the choice of algorithm.
+
+There are a great number of choices to be made in the process, however,
+especially as there many different digital signature algorithms, and
+presumably the revised FIPS cannot specify every one of them. Moreover,
+each digital signature algorithm has many implementation options. The
+challenge to NIST, then, is to determine which choices to support.
+
+The original DSS is notable in its focus: one digital signature
+primitive, one choice of arithmetic, a small set of key sizes, and one
+hash function. When broadening DSS to support other algorithms,
+including RSA and elliptic curve cryptosystems, a number of choices thus
+remain:
+
+* Which digital signature primitives (i.e., which underlying
+mathematical operations)? The RSA primitive is well enough defined, but
+what about the Rabin (even-exponent) primitive and RSA variants
+involving Jacobi symbol computations, such as those defined in the annex
+to ISO/IEC 9796? And for elliptic curves, there are even more choices:
+in addition to the elliptic-curve analog of DSA, there are
+elliptic-curve analogs of the Nyberg-Rueppel and Schnorr signature
+schemes, as well as analogs based "provably-secure" variants of DSA
+itself.
+
+* Which choices of arithmetic? DSA and RSA are both based on modular
+arithmetic. Elliptic-curve signature algorithms can be based either on
+modular arithmetic alone, or a combination of modular arithmetic and
+arithmetic over a characteristic-2 finite field. Within the choice of
+characteristic-2 arithmetic, there is a further issue of finite field
+representation (polynomial vs. normal basis), a choice that affects the
+operation of the digital signature algorithms.
+
+* Which key sizes? For many reasons a range of key sizes is useful to
+have in a standard; DSS currently allows DSA key sizes from 512 to 1024
+bits in steps of 64. Similar ranges would need to be defined for RSA and
+for elliptic curve algorithms. Related to this, the size of the subgroup
+in which operations are performed (the size of the prime q in DSA) would
+need to be defined for elliptic curve algorithms.
+
+The question of elliptic-curve key sizes is a particularly interesting
+one, given their promise of shorter key sizes and what some consider to
+be a relatively small level of experience in the open research community
+with elliptic curve cryptanalysis. We would be interested on NIST's
+process of developing confidence here, as with the other algorithms.
+
+* Which hash functions? Digital signature algorithms of the same type as
+DSA, where the signature is appended to the message, generally apply a
+one-way hash function to a message and process the result with the
+digital signature primitive. (Sometimes there is also an intermediate
+"encoding" step between hashing and the primitive.) Hash functions and
+encoding techniques are also choices that need to be made.
+
+The fact that there are many choices to be made should not be viewed as
+an obstacle to standardization, but rather as an opportunity for an
+optimal outcome. NIST need not be limited to a few candidate algorithms,
+but rather has great flexibility. Each choice has its own benefits, and
+NIST can make choices that best reflect the needs of both commerce and
+government.
+
+NIST's choices are important, as they lend an endorsement to technology
+on a global scale, not just for the U.S. government. We encourage NIST
+to consider the options broadly and conservatively.
+
+Some other comments:
+
+1. Regarding the issue of encryption capability mentioned in the request
+for comments:
+
+> Any algorithms proposed for digital signature must be able
+> to be implemented such that they do not support encryption unless keys
+> used for encryption are distinct from those used for signature and are
+> recoverable.
+
+All of the approaches mentioned so far have this property when the
+digital signature algorithm is implemented with a required hash-function
+step. While it is true that some digital signature primitives alone may
+provide encryption capability (including DSA variants and their elliptic
+curve analogues as well as RSA), any such primitive can be combined with
+a hash function to eliminate unintended use as an encryption function.
+
+2. Regarding patents:
+
+>    Comments are particularly sought with respect to the RSA and
+>elliptic curve techniques. In addition, parties believing their patents
+>or other intellectual property pertain to either of these techniques
+>are asked to comment and provide specifics of the nature of their
+>claims.
+
+RSA Data Security is exclusive licensee of U.S. Patent No. 4,405,829,
+which covers digital signatures based on the RSA algorithm. A sample
+open patent license is available from RSA Data Security. RSA Data
+Security supports the ANSI patent license policy.
+
+RSA Laboratories looks forward to further participation in the
+development and review of the revised FIPS. Thank you for this
+opportunity to comment. 
+
+Sincerely,
+
+Burton S. Kaliski Jr., Ph.D.
+Chief Scientist
+RSA Laboratories
+
+20 Crosby Drive
+Bedford, MA  01730
+(617) 687-7057
+(617) 687-7019 (fax)
+burt@rsa.com
+
+
+
+============
+
+From: Carpenter_J <Carpenter_J@BLS.GOV>
+To: "FIPS186@nist.gov  for comments" <FIPS186@nist.gov>
+Cc: Arnold Bresnick <Bresnick_A@BLS.GOV>, SECURE <SECURE@BLS.GOV>,
+        DCCTStaff <DCCTStaff@BLS.GOV>, Ann Fisher <Ann.Fisher@ost.dot.gov>,
+        "Silver, Stephanie D." <sdsilv1@missi.ncsc.mil>, elaine.frye@nist.gov
+Subject: proposed FIPS186 comments
+Date: Mon, 11 Aug 1997 17:08:52 -0400
+
+August 11, 1997
+
+TO:  Director, Information Technology Laboratory
+
+ATTN: Planned Revision to FIPS 186, Technology 
+National Institute of Standards and Technology
+
+RE: Notice; request for comments on proposed change to FIPS186
+
+As the representative of the Bureau of Labor Statistics on the Business
+Working Group of the Federal Public Key Infrastructure (FPKI) Steering
+Committee, I wish to comment on the NIST proposal to revise FIPS 186,
+Digital Signature Standard. 
+
+Specifically, I support the inclusion of additional public-key based
+digital algorithms.  
+
+Already, the Bureau has found it necessary to obtain digital signature
+(DS) certificates based on the RSA  algorithm to support reasonably
+secure Web server transactions for our pilot data collection projects.
+These pilots will be the key to significant improvements in the Bureau's
+data collection programs and depend entirely on common off-the-shelf
+(COTS) products.  
+
+Although the current DS-based security functions of these projects are
+limited to verifying the identity of our Web server to client browsers
+before establishing subsequent SSL sessions, I expect that DS-based
+mechanisms will prove beneficial  in implementing other security
+functions in our data collection programs.  These functions include:
+*	Authentication of the source and integrity of documents and
+data.
+*	Identification and authentication of clients for purposes of
+controlling access to our data base servers.
+These security functions will depend on the ability to interoperate with
+the Certificate Authorities (CAs) chosen and trusted by our survey
+respondents.
+
+I expect the Bureau to pursue many other opportunities which depend on
+interoperable CAs.  These include applications such as:
+*	e-mail
+*	public data dissemination
+*	academic use of BLS survey data
+
+In addition, complete integration of applications such as purchase
+requisitions and travel requests will also involve outside entities.
+All of the above applications will involve validating DSs from entities
+outside of the government.
+
+Since the federal government can not and should not control such
+detailed business practices as the DS algorithm to be used by public
+entities, federal agencies will need to interoperate with the DS
+algorithms the public has chosen to trust.  Indeed, the ultimate test of
+a DS algorithm will be public trust.
+
+Including additional algorithms which are widely accepted will
+strengthen
+industry and government adherence to FIPS.  I think it is increasingly
+important to have strong adherence to FIPS security standards because
+they will be the basis for evaluation by NIST approved testing labs.  I
+think these testing labs will be extremely advantageous to agencies like
+BLS who have proved reluctant to adopt new technologies with unknown
+vulnerabilities.  There are many Digital Signature applications, such as
+purchasing, in which GSA and GAO will be looking closely over our
+shoulders.  Program administrators will be reluctant to use accounting
+procedures not sanctioned by as many authorities as possible. 
+
+If you have questions, you can contact me at 202-606-7536 or email to
+CarpenterJ@bls.gov
+
+Sincerely,
+
+Jim Carpenter
+Senior Mathematical Statistician
+Division of Communications and Computing Technologies
+Bureau of Labor Statistics
+
+
+============
+
+From: William_Binzel@mastercard.com
+X-Authentication-Warning: pur1: Host mcnpur41.mastercard.com claimed 
+to be mastercard.com
+X-Lotus-FromDomain: MASTERCARD
+To: Fips186@nist.gov
+Date: Mon, 11 Aug 1997 18:47:22 -0400
+Subject: Digital Signature Announcement -- Comments
+
+
+
+Subject:  Digital Signature Announcement
+Title: Announcing Plans to Revise Federal Information Processing Standard
+186, Digital Signature Standard
+
+Solicited Comments:
+
+MasterCard International supports the revision to the FIPS 186 to include
+additional public-key based digital signature algorithms.  The revision
+should include both RSA and ECDSA (elliptic curve digital signature
+algorithm).  The revised FIPS should be based respectively on ANSI  X9.31
+(RSA) and X9.62 (ECDSA) draft standards developed in the ANSI ASC X9F1
+working group.  The government end user requirement is already reflected in
+NIST's document titled "Minimum Interoperability Specification for PKI
+Components" which supports RSA and ECDSA along with DSA.  The choice in
+algorithms allow users greater flexibility in the design, implementation
+and cost of applications using these secure public-key systems.
+
+MasterCard, as one of the participants in the development of the SET 1.0
+specification and the EMV chip card specification, recognizes that RSA is
+an industry "de facto" standard and should be included in the FIPS.
+MasterCard also recognizes that some public-key algorithms may provide
+certain efficiencies over the existing FIPS 186 limitations (DSA) under
+specific application environments.
+
+MasterCard appreciates the opportunity to comment on this announcement.  If
+you have any questions about these comments or MasterCard International's
+support of this effort, please feel free to contact me.
+
+Sincerely,
+
+William P. Binzel
+Vice President
+Government Relations
+MasterCard International
+
+
+============
+
+From: JIM_SCHINDLER@HP-Cupertino-om9.om.hp.com
+X-Openmail-Hops: 1
+Date: Mon, 11 Aug 97 16:20:09 -0700
+Subject: Hewlett-Packard Comments 
+To: FIPS186@nist.gov, KEYEX@nist.gov
+Cc: js@cup.hp.com
+
+Item Subject: cc:Mail Text
+          Director, Information Technology Laboratory
+          Technology Building
+          National Institute of Standards and Technology
+          Gaithersburg, Maryland  20899
+          
+          
+          
+          Hewlett-Packard Company believes that future Federal 
+          Information Processing Standards (FIPS) concerned with
+          public key cryptography should include standards for
+          the use of elliptic curve cryptography (ECC).  We believe
+          that this public key technique will play a significant
+          role in the future of information security because of
+          both efficiency and strength.
+          
+          In addition, it should be noted that the current standards
+          activities of both ANSI and IEEE have been encouraging
+          and influential in setting the future directions for such 
+          applications as banking, electronic commerce, and wireless.
+          
+          In summary, we believe that future FIPS and NIST documents 
+          in this critical area of public key cryptography should 
+          include the option of ECC.
+          
+          Let us know if you have any questions or would like further 
+          information.
+          
+          Best regards,
+          
+          Jim Schindler
+          Information Security Program Manager
+          Hewlett-Packard Company
+          Voice: (408) 447-4600
+          Email:  js@cup.hp.com
+
+
+============
+
+From: Scott Schnell <schnell@RSA.COM>
+To: "'fips186@nist.gov'" <fips186@nist.gov>
+Subject: RSA Data Security Comments on FIPS 186 RFC
+Date: Mon, 11 Aug 1997 17:43:57 -0700
+
+August 11, 1997
+
+Director, Information Technology Laboratory
+Planned Revision to FIPS 186
+A231 Technology Building
+NIST
+Gaithersburg, Md. 20899-0001
+<fips186@nist.gov>
+
+Dear Director:
+
+We at RSA Data Security, a major supplier of cryptographic security 
+products and toolkits, are pleased by the announcement that NIST is 
+planning to develop a proposed revision to Federal Information 
+Processing Standard 186, the Digital Signature Standard.  RSA 
+encourages this effort and believes that the government and commercial 
+use of cryptography will be enhanced by this initiative.
+
+By augmenting the FIPS 186 with choices between the current Digital 
+Signature Algorithm (DSA) and alternatives such as RSA, NIST will 
+encourage more flexibility and a wider compliance of both industry and 
+government with FIPS 186. However, the addition of several different 
+digital signature algorithms will require specific implementation 
+options and algorithm choices that NIST will need to determine and 
+define. As the industry leader in cryptographic security technology 
+and software toolkits, we urge you to factor in the following items in 
+your decision-making process.
+
+Firstly, we are encouraged that the RSA algorithm is being considered 
+for inclusion in FIPS 186. Its status as the de facto algorithm of 
+choice in practically every security standard for commercial use of 
+cryptography today has given us and others a substantial history and 
+confidence in RSA and commercially applied key lengths as a basis for 
+sound policy.
+
+Secondly, the recommendation of RSA is that the current limited 
+expertise and understanding of elliptic curve cryptosystems (ECC) 
+represents a significant risk for today's data security applications. 
+ In protecting valuable data with cryptography, we are relying on the 
+proven strength of a mathematical technique. In industry and 
+cryptographic academia, the trust in this strength is typically earned 
+over years of intensive study. Surprises can never wholly be ruled 
+out, and only by studying a problem closely from many different 
+perspectives can we hope that unforeseen advances are less likely. 
+ Our input to the FIPS process is that this immaturity in the state of 
+ECC science warrants substantial caution in including this technology 
+in a FIPS, as it will likely prompt short term deployment.  If 
+included, it should be on an exploratory basis.  Many of the world's 
+top cryptographers and cryptanalysts share this view, and we present 
+excerpts of their comments below for your review.
+
+Lastly, considerable work remains to fully understand the appropriate 
+choices to be made between the variants of ECC technology.  We have 
+observed that the success or failure of a variety of standards over 
+the years has often revolved around both selecting theoretically and 
+empirically proven technologies, and also in implementing these in an 
+"industry standard" way such that each implementation is compliant 
+with others.  It is RSA's view that elliptic curve cryptosystem 
+variants are not well or broadly understood, that several of these 
+incorporate vastly different options and implementation choices, and 
+that incompatibility risks warrant further study prior to choices 
+being made on a national or worldwide scale.
+
+
+Sincerely,
+		
+
+Scott T. Schnell
+Vice President of Marketing
+RSA Data Security Inc.
+
+
+
+Comments from noted cryptographers and cryptanalysts:
+
+
+ "It is true that 160-bit elliptic curve cryptosystems may offer some 
+advantages compared to 1024-bit RSA: smaller keys, less communication, 
+storage, and faster computation. But if I would have to make a choice 
+today between the two, purely based on perceived security, I would opt 
+for 1024-bit RSA. The elliptic curve discrete logarithm problem has 
+been around for a relatively short amount of time. In my opinion only 
+relatively few people have looked at it. Therefore, we cannot yet feel 
+sufficiently confident, where it should be noted that even marginal 
+progress could have very damaging consequences for the security of 
+160-bit elliptic curve cryptosystems. Thus, right now I think it would 
+not be prudent to switch from 1024-bit RSA to 160-bit elliptic curve 
+cryptosystems."
+
+Dr. Arjen K. LenstraVP, Emerging Technologies, Corporate Technology 
+OfficeCitibank, N.A.
+
+"Major systems must be based on security technology that meets 
+performance and functionality needs, while leaving little to chance in 
+how well the technology is understood and trusted.  The RSA public key 
+cryptosystem meets these needs elegantly, providing superior 
+performance in the most often used scenarios like signature 
+verification, and by being supported by a robust body of research and 
+cryptanalytic results.  Elliptic curve technology is interesting, 
+perhaps a little newer than factoring or discrete logs, but needs more 
+study and analysis before it is mature."
+
+Dr. Taher ElGamalChief ScientistNetscape Communications Corp.
+
+ "The discrete logarithm problem for elliptic curves is something that 
+is fairly new. Very little research has been done on this problem. 
+There is one specific result by Menezes and Vanstone, STOC 91. It 
+gives a subexponential algorithm for discrete logarithms in 
+supersingular elliptic curves. This suggests that the general problem 
+is of a similar nature as the discrete log modulo primes p (i.e. in 
+the multiplicative group mod p) and the problem of factoring integers. 
+However we do not know subexponential algorithms for all elliptic 
+curves. In the cases we know subexponential algorithms, they are 
+somewhat less efficient than those for factoring integers.
+
+"From what we know now, it looks as if the discrete logarithm problem 
+for elliptic curves is somewhat harder than the discrete logarithm 
+modulo primes p which itself looks a bit harder than factoring 
+integers. But it is unreasonable to assume that it has straight 
+exponential complexity.
+
+"A very particular case are elliptic curves in fields of powers of 2. 
+They have been proposed since there the arithmetic is quite efficient. 
+This particular choice seems to be risky. There are only a few fields 
+that can be used. If the discrete logarithm problem collapses for 
+these particular fields it nearly collapses for all elliptic curves of 
+this type."
+
+Dr. Claus P. SchnorrProfessor or Mathematics and Computer Science
+University of Frankfurt a.M.
+
+"Elliptic curves show promise as an alternative basis on which to 
+implement public-key cryptography.  They are a plausible "back-up" to 
+RSA in case should someone discover a fast integer factorization 
+algorithm.  And in some applications their apparent ability to utilize 
+smaller public keys might be of interest.
+
+"But the security of cryptosystems based on elliptic curves is not 
+well understood, due in large part to the abstruse nature of elliptic 
+curves.  Few cryptographers understand elliptic curves, so there is 
+not the same widespread understanding and consensus concerning the 
+security of elliptic curves that RSA enjoys.  Over time, this may 
+change, but for now trying to get an evaluation of the security of an 
+elliptic-curve cryptosystem is a bit like trying to get an evaluation 
+of some recently discovered Chaldean poetry.  Until elliptic curves 
+have been further studied and evaluated, I would advise against 
+fielding any large-scale applications based on them.
+
+"In the end, time will tell how well they stand up to attack."
+
+Dr. Ronald L. RivestFounder
+RSA Data Security
+
+ "It is correct that I am suspicious of elliptic curve cryptosystems. 
+I have never heard an argument which persuaded me that there were 
+reasons in principle for believing that the discrete logarithm problem 
+on elliptic curves is strictly exponential. I suspect that the lack of 
+a sub-exponential algorithm is merely a matter of neglect and that 
+intense scrutiny - which a commercial implementation of an elliptic 
+curve cryptosystem might engender - could readily change the 
+situation. I am fortified in this opinion by the fact that the 
+Jacobians of hyperelliptic curves (elliptic curves are a special case 
+of hyperelliptic curves) were also suggested for cryptography and 
+their presumed complexity was based on the same arguments used for 
+elliptic curves. Nonetheless Ming-Deh Huang, Jonathan DeMarrais and I 
+[1] were able to show that for `high genus' hyperelliptic curves a 
+subexponential algorithm does exist. I believe that it would be 
+imprudent to base the security of a cryptosystem on the assumption 
+that an exponential time algorithm is required for the elliptic curve 
+problem."
+
+[1] Leonard M. Adleman, Jonathan DeMarrais and Ming-Deh Huang ``A 
+subexponential algorithm for discrete logarithms in the rational 
+subgroup of the Jacobian of a hyperelliptic curve over a finite 
+field''.  Proceedings of the 1994 Algorithmic Number Theory Symposium 
+Eds. L.M. Adleman and M-D. Huang. Springer-Verlag Lecture Notes In 
+Computer Science, 877: 28-40. 1994.
+
+Dr. Leonard M. AdlemanHenry Salvatori Professor of Computer Science
+University of Southern California
+
+
+"The public-key cryptosystem of choice for a Public-Key Infrastructure 
+(PKI) is RSA because of its very fast digital signature verification 
+and public-key encryption operations.  The competitors to RSA are 
+systems based on the discrete logarithm problem, such as DSA, 
+Diffie-Hellman, and the elliptic curve variants of DSA and 
+Diffie-Hellman.  These schemes are competitive with RSA on speed of 
+digital signature generation and private-key decryption, but are up to 
+two orders of magnitude slower at digital signature verification and 
+public-key encryption.
+
+"The importance of the speed of signature verification and public-key 
+encryption can be seen from the way that cryptography is used in a 
+PKI.  Consider the example of secure email.  An email is signed just 
+once, but that signature must be verified by each recipient. 
+Certificates and revocation lists are signed once by a Certification 
+Authority (CA), but are typically verified many thousands of times. A 
+full-scale PKI will have multiple cross-certified CAs requiring end 
+user software to verify multiple certificates and revocation lists to 
+complete a single transaction.  When encrypting email, the symmetric 
+key used to encrypt the email contents must be individually encrypted 
+for each recipient so that many public-key encryptions must be 
+performed to send a single email.  These operations are quite fast 
+when using RSA, but are much slower when using DSA, Diffie-Hellman, or 
+their elliptic curve variants.
+
+"The main advantage that elliptic curve cryptography has over other 
+public-key algorithms is that its digital signatures and encrypted 
+symmetric keys are shorter.  This is not important for most 
+applications on PCs, but there are other applications where this can 
+be important. Elliptic curve operations can also be implemented fairly 
+compactly in custom silicon.
+
+"Public-Key Infrastructures should be flexible enough to handle the 
+full range of popular public-key algorithms available. Currently, RSA 
+is the most widely used, and this is likely to continue to be the case 
+due to its advantages of fast digital signature verification and fast 
+public-key encryption."
+
+Dr. Michael J. WienerSenior Cryptologist
+Entrust Technologies
+
+
+
+"Recent work carried out at Royal Holloway, University of London 
+indicates that with current technology, and anticipated technology 
+advances, RSA at 706 bits may be required by 2006 to resist attack.
+
+"While one can never rule out the possibility of a mathematical 
+breakthrough, and hence should support the concept of 'algorithm 
+agility', the analysis referenced above suggests, and I believe, that 
+1024 bit RSA will continue to be considered secure for many years to 
+come."
+
+Dr. Henry BekerChairman and Chief ExecutiveZergo, plc
+
+
+
+ "ECC has not been around for that long. In fact, until very recently 
+it had not been used in practice. Therefore, cryptanalysts have not 
+had as much time to scrutinize the underlying problem, which is the 
+discrete logarithm problem over elliptic curve groups.  I know of no 
+published result giving a detailed analysis of the costs of breaking 
+the underlying problem.  I also know of no implementation attempting 
+to break this problem.
+
+"While we do have asymptotic run-time estimates for the best known 
+methods, translating those estimates into actual run-times is 
+problematic until someone implements those methods.
+
+"Therefore, the figure of 160-bits is somewhat pulled out of the air 
+-- it is based on fairly crude estimates, and is not backed up by an 
+implementation.  Nor is it backed up by as many years of active 
+cryptanalytic research as the RSA results are."
+
+Bob SilvermanSenior Research ScientistRSA Laboratories East
+
+
+============
+
+X-Sender: jim.brandt@postoffice.worldnet.att.net
+Date: Tue, 12 Aug 1997 15:58:08 -0400
+To: FIPS186@nist.gov, KEYEX@nist.gov
+From: James Brandt <jim.brandt@postoffice.worldnet.att.net>
+Subject: NIST Response
+Cc: npiazzola@verisiggn.com, jbrandt@verisign.com
+
+Director, Information Technology Laboratory
+ATTN:  Planned Revision to FIPS 186
+Technology Building, Room A231
+National Institute of Standards and Technology
+Gaithersburg, MD 20899
+
+
+	VeriSign supports the Government's initiatives to revise the Federal
+Information Processing Standard (FIPS) 186 Digital Signature Standard, and
+to develop a new FIPS for Public-Key Based Cryptographic Key Agreement and
+Exchange.  In particular, we support the recommendation to incorporate the
+RSA algorithm within the revised/new FIPS in order to faciltate a more
+rapid expansion and use of available secure electronic commerce and
+communications technology by Federal departments and agencies.
+
+	As you are already aware, the RSA technology has been adopted as the 
+de facto industry standard with over 80 million products shipped worldwide.
+These products provide industry, government, and private citizens the
+ability to securely and reliably conduct business, government, and personal
+transactions on the Internet easily, efficiently, and at low cost.
+Although there are many useful applications that have already been
+pioneered using the RSA security technology, secure web browsing (SSL 2/3)
+and secure mail (S/MIME) are probably the two most important that could
+have significant near-term benefit, particularly within government.
+
+	VeriSign has worked extensively with Netscape, Microsoft and other 
+leading electronic commerce vendors to seamlessly integrate their secure 
+browser and mail applications with VeriSign's public key infrastructure 
+(PKI) for ubiquitous certificate management and directory services.  These 
+commercial security applications, in conjunction with VeriSign's PKI, use 
+the RSA digital signature and key exchange algorithms to provide the security
+services of authentication, data integrity, non-repudiation, and privacy.
+The current FIPS 186 compliant DSS algorithm has not been adopted on nearly
+as wide a scale as has the RSA technology.  Failure of wide spread DSS
+support within commercial security applications has also inhibited the
+support of DSS by commercial PKI service providers.  As a result, most
+government agencies are left with the unpleasant alternatives to either
+develop their own custom application and PKI support infrastructure, skirt
+the FIPS by declaring their project as "pilot" or file a formal waiver in
+order to take advantage of RSA based commercial security products and PKI
+services, or delay/postpone implementation.  All of these alternatives
+result in unnecessary cost, inefficiencies, and schedule delay to important
+re-engineering initiatives that could substantially reduce the cost and
+improve productivity in the way government agencies operate internally,
+interact together and with their industry partners, and provide service to
+the public.
+
+	VeriSign agrees with the government that the privacy of a User's 
+signature key should always be maintained and not be divulged to a third 
+party.  We further agree there are legitimate business and public safety 
+concerns that justify the use of techniques to support the recovery of 
+encrypted data when access to the User's private encryption key is 
+neither possible or practical.  However, these two requirements do not 
+necessarily result in the need to mandate two distinct public/private key 
+pairs (and digital certificates), one for signature and the other for key 
+exchange.  A single public/private key pair (and digital certificate) 
+should be permitted at all times, even when "key recovery" is a requirement, 
+since most techniques provide for recovery of the session key without 
+requiring access to the private key used for both signature and key 
+exchange functions.
+
+	We appreciate the opportunity to comment on the government's proposed
+strategy to expand the existing FIPS.  We fully concur that the RSA
+algorithm should be included in a revised FIPS 186 and also be included in
+a new FIPS for key agreement and exchange, and believe it should be quickly
+adopted.  In so doing, we believe many Federal agencies and departments
+will be enabled to move forward to implement important re-engineering
+initiatives that have the potential to significantly reduce the cost of
+government operations while at the same time improve the efficiency and
+robustness of its services.
+
+
+						/s/
+
+					 Nicholas Piazzola
+					V.P. Federal Markets
+				 	   VeriSign, Inc
+
+
+============
+
+From: Bresnick_A <Bresnick_A@BLS.GOV>
+To: FIPS186@nist.gov
+Cc: Bresnick_A <Bresnick_A@BLS.GOV>, Chen-Nash_E <Chen-Nash_E@BLS.GOV>,
+        Carpenter_J <Carpenter_J@BLS.GOV>
+Subject: Proposed FIPS186 comments
+Date: Thu, 14 Aug 1997 09:06:50 -0400
+
+
+August 14, 1997
+
+TO:  Director, Information Technology Laboratory
+
+ATTN: Planned Revision to FIPS 186, Technology National Institute of
+Standards and Technology
+
+RE: Notice; request for comments on proposed change to FIPS186
+
+As the Director of the Directorate of Technology and Computing Services
+at the Bureau of Labor Statistics and a member of the Federal Public Key
+Infrastructure Steering Committee, I wish to support the NIST proposal
+to revise FIPS 186, Digital Signature Standard, to include additional
+algorithms. 
+
+I expect digital signatures (DSs) to be an essential technology in
+future improvements to the Bureau's data collection programs as well as
+many of our office and administrative applications.  These improvements
+will be based on the use of common, off-the-shelf software products.
+The success of the DS based mechanisms will depend directly on the
+ability of these products to interoperate with publicly accepted
+algorithms.  It would be very useful to the industry if FIPS provided
+guidance for the use of these additional algorithms in applications.
+Products certified to be FIPS compliant would give the Bureau a measure
+of confidence.
+
+If you have questions, you can call me at 202-606-7603 or email to
+BresnickA@bls.gov
+
+Sincerely,
+
+Arnold Bresnick
+Director
+Directorate of Technology and Computing Services
+Bureau of Labor Statistics
+
+
+============
+
+
+--- END UNTRUSTED ARCHIVED CONTENT ---

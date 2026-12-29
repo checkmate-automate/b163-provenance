@@ -1,0 +1,146 @@
+Found archived version of http://csrc.nist.gov/encryption/
+
+Archived URL: https://web.archive.org/web/19991002054858id_/http://csrc.nist.gov/encryption/
+Timestamp: 19991002054858
+Available: Yes
+
+Content-Type: text/html
+
+--- BEGIN UNTRUSTED ARCHIVED CONTENT ---
+<HTML>
+<HEAD>
+   <META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=iso-8859-1">
+   <META HTTP-EQUIV="Expires" CONTENT="Thu, 01 Dec 1997 00:00:01 EST">
+   <META HTTP-EQUIV="Reply-to" CONTENT="webmaster-csrc@nist.gov">
+   <META NAME="GENERATOR" CONTENT="Mozilla/4.04 [en] (Win95; I) [Netscape]">
+   <TITLE>Encryption</TITLE>
+</HEAD>
+<BODY TEXT="#000000" BGCOLOR="#FFFFFF">
+<LINK REV="made" HREF="mailto:webmaster-csrc@nist.gov"><A HREF="http://csrc.nist.gov/"><IMG SRC="http://csrc.nist.gov/icons/up.xbm" NOSAVE HEIGHT=16 WIDTH=16></A><A HREF="http://csrc.nist.gov/">
+Computer Security Resource Clearinghouse&nbsp;</A>&nbsp;
+<HR>
+<CENTER>
+<H1>
+Encryption</H1></CENTER>
+
+<H3>
+Encryption</H3>
+
+<UL>
+<H4>
+Advanced Encryption</H4>
+
+<UL>
+<LI>
+<B><A HREF="http://www.nist.gov/aes">Advanced Encryption Standard (AES)
+Development Effort</A></B></LI>
+</UL>
+
+<H4>
+DES, Triple DES</H4>
+
+<UL>
+<LI>
+<I>July 23, 1999</I> - <A HREF="http://csrc.nist.gov/cryptval/des/46-3comments.pdf">Electronic
+comments</A> submitted to NIST, regarding NIST's Federal Register <A HREF="http://csrc.nist.gov/cryptval/des/fr990115.htm">announcement</A>
+proposing <B><A HREF="http://csrc.nist.gov/fips/dfips46-3.pdf">Draft FIPS
+46-3, <I>Data Encryption Standard (DES)</I></A></B>.</LI>
+
+<BR>&nbsp;
+
+<P>&nbsp;</UL>
+
+<CENTER><FONT COLOR="#0066FF"><FONT SIZE=+1>(For more information, please
+go to <A HREF="http://csrc.nist.gov/cryptval/welcome.html">Cryptographic
+Standards and Validation Programs</A></FONT></FONT>.)</CENTER>
+</UL>
+
+<H3>
+Declassified Algorithms</H3>
+
+<UL>
+<LI>
+<A HREF="http://csrc.nist.gov/encryption/skipjack-kea.htm">SKIPJACK and
+KEA algorithms</A> have been DECLASSIFIED by the National Security Agency
+(NSA).</LI>
+</UL>
+
+<H3>
+Digital Signatures</H3>
+
+<UL>
+<LI>
+<I>July 23, 1999</I> - <A HREF="http://csrc.nist.gov/cryptval/dss/186-1comments.pdf">Electronic
+comments</A> submitted to NIST, regarding NIST's Federal Register <A HREF="http://csrc.nist.gov/cryptval/dss/fr981215.htm">announcement</A>
+of <B><A HREF="http://csrc.nist.gov/fips/fips1861.pdf">FIPS 186-1,<I> Digital
+Signature Standard</I></A></B>.</LI>
+
+<BR>&nbsp;
+
+<P>&nbsp;
+<LI>
+<I>August 1997</I> - <A HREF="http://csrc.nist.gov/encryption/186cmts.txt">Electronic
+Comments</A> submitted to NIST, regarding NIST's Federal Register <A HREF="http://csrc.nist.gov/encryption/ann1.txt">announcement</A>
+proposing a revision to <B>FIPS 186, <I>Digital Signature Standard</I></B>.</LI>
+
+<BR>&nbsp;
+
+<P>&nbsp;</UL>
+
+<CENTER><FONT COLOR="#0066FF"><FONT SIZE=+1>(For more information, please
+go to <A HREF="http://csrc.nist.gov/cryptval/welcome.html">Cryptographic
+Standards and Validation Programs</A></FONT></FONT>.)</CENTER>
+
+<H3>
+Key Management/Exchange</H3>
+
+<UL>
+<LI>
+<I>August 1997</I> - <A HREF="http://csrc.nist.gov/encryption/keyxcmts.txt">Electronic
+Comments</A> submitted to NIST, regarding NIST's Federal Register <A HREF="http://csrc.nist.gov/encryption/ann2.txt">announcement</A>
+proposing a new <B>FIPS for public-key based cryptographic key management
+and exchange</B>.</LI>
+
+<BR>&nbsp;</UL>
+
+<H3>
+Elliptic Curves</H3>
+
+<UL>
+<LI>
+August 1999 � NIST intends to recommend (but not require) the following
+set of Elliptic Curves for Federal government use. These curves have been
+generated and reviewed by the government and include key sizes that are
+commensurate&nbsp; with the AES and other FIPS approved cryptographic algorithms.
+Providing this limited set of recommended curves will address interoperability
+and testing concerns. The Elliptic Curves are provided in <A HREF="http://csrc.nist.gov/encryption/NISTReCur.ps">Postscript</A>
+, <A HREF="http://csrc.nist.gov/encryption/NISTReCur.pdf">PDF</A> and <A HREF="http://csrc.nist.gov/encryption/NISTReCur.doc">Word97</A>
+formats.&nbsp; For general information about elliptic curves, you may refer
+to <A HREF="http://www.nist.gov/cgi-bin/exit_nist.cgi?url=http://www.cacr.math.uwaterloo.ca/">ECDSA</A>
+(select �Technical Reports� and scan for �The Elliptic Curve Digital Signature
+Algorithm (ECDSA)� by D. Johnson and A. Menezes).</LI>
+</UL>
+
+<H3>
+Export</H3>
+
+<UL>
+<LI>
+For information regarding the export of cryptographic technology, please
+visit the <A HREF="http://www.nist.gov/cgi-bin/exit_nist.cgi?url=http://www.bxa.doc.gov/Encryption">Bureau
+of Export Administration's home page</A>.</LI>
+</UL>
+
+<CENTER><IMG SRC="http://csrc.nist.gov/images/profline.GIF" ALT="horizontal bar" NOSAVE HEIGHT=4 WIDTH=500></CENTER>
+
+<CENTER><A HREF="#page top"><IMG SRC="http://csrc.nist.gov/images/up.GIF" ALT="Up arrow" NOSAVE BORDER=0 HEIGHT=16 WIDTH=17 ALIGN=TEXTTOP></A><B><I><FONT COLOR="#FF0000">
+Top of Page&nbsp;<A HREF="http://csrc.nist.gov/welcome.html"><IMG SRC="http://csrc.nist.gov/images/up.GIF" ALT="Up arrow" NOSAVE BORDER=0 HEIGHT=16 WIDTH=17 ALIGN=TEXTTOP></A>
+CSRC Home Page</FONT></I></B></CENTER>
+
+<CENTER>Please send comments or suggestions to <A HREF="mailto:webmaster-csrc@nist.gov">webmaster-csrc@nist.gov.</A></CENTER>
+
+<CENTER>Last Modified: August 24, 1999.</CENTER>
+
+</BODY>
+</HTML>
+--- END UNTRUSTED ARCHIVED CONTENT ---

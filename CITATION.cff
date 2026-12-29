@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "B-163 seed provenance: tests and results"
+authors:
+  - family-names: Monks
+    given-names: Ashok
+repository-code: "https://github.com/checkmate-automate/b163-provenance"
+version: "1.0.0"
+date-released: 2026-12-29
+license: CC0-1.0
+license-note: "CC0 covers original code and text only; see LICENSE_NOTE.md for third-party material"
+message: "If you use this work, cite it as below and credit the prior work listed in README.md."
