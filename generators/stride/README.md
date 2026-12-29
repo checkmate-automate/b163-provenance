@@ -59,3 +59,11 @@ Anthropic's binary-curve sessions used a halved clock; the seeded sweeps above u
   32-bit words anywhere in the first 200 outputs (both word and byte orders); random() TYPE_3 as 20 consecutive bytes
   (top byte, low byte, bits 15–8) anywhere in the first 200 outputs, both byte orders. Planted controls found. hits=0.
   mrand48 needs no session sweep: the seed-free brute (strides 1–64) already covers every seed and every draw count.
+
+## Base-point fingerprint and bit-reversal readings (29 Dec 2026)
+- Top-bit fingerprint of Gx and Gy for all ten NIST binary curves, right-aligned 32-bit words, polynomial AND normal
+  basis: no curve shows the 31-in-32 pattern of the binary seeds, so the binary base points were not drawn as lrand48 words.
+- Derived-bit check on B-163/SEED/XKEY: bit 31 of each word is not parity(low 31), bit 0, bit 30 or a size threshold; it
+  equals the word index parity (set on words 0, 2, 4), i.e. set at bit positions 159, 95, 31 and clear at 127, 63 in all three.
+- Per-word (rev32) and per-byte (rev8) bit-reversal readings, both word orders: unknown-constant fits mod 2^32/2^31,
+  lrand48 (31-bit), mrand48, drand48 top-byte lattice; and 64-bit-chunk reversal against MMIX/PCG multipliers: none.

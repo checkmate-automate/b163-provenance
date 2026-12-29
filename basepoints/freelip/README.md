@@ -16,3 +16,9 @@ page gives no seed range or discard range for what was tried. This folder sweeps
 Not covered: seeds ≥ 2^26 (binary) / 2^22 (prime); other limb widths; NTL's later generators; a draw of y rather than x;
 a reduction mod n rather than mod 2^m or f. The negative says the published recipe with small seeds does not produce
 these base points under the natural binary-field readings; it does not say what does.
+
+## Clock-seeded extension (29 Dec 2026)
+The binary-seed sessions used the Unix clock (halved) as seed, so the FreeLIP sweep was extended from seeds < 2^26 to
+clock values: `fl bin 820454400 946684800` (raw seconds, 1 Jan 1996 – 1 Jan 2000) and `fl bin 410227200 473342400`
+(halved clocks, same span). Same 184 targets, same windows and readings. hits=0 for both. Prime mode over the same
+ranges is ~16 h (a modular reduction per window) and was not run.

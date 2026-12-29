@@ -86,6 +86,8 @@ sections 2 and 3.
 | Sign-alternation lead: masked-bit-31 truncated-LCG fits; same-offset pair-difference lattice; human-randomness features; alternation-forcing word recurrences (generators/stride/) | B-163, SEED, XKEY | all negative (controls found); after audit, alternation demoted to an observation (SEED/XKEY are one sample; P ≈ 2⁻⁵) |
 | Solver-audit batch: raw 48-bit state windows, contiguous 31-bit and 15-bit packings at every bit offset, byte-swapped masked words, curve-name hashes (generators/stride/solver_audit.py) | B-163, SEED, XKEY | no hit |
 | Half-clock seeds (1990–2000) for MT19937/random(); rejection-draw sessions (raw + half clocks 1997–99, 200 outputs) for MT19937 words and random() bytes (generators/stride/session200.c) | B-163, SEED, XKEY | no hit (controls found) |
+| FreeLIP binary base-point recipe with clock seeds (raw 1996–2000, halved) (basepoints/freelip/) | 184 binary base-point targets | no hit |
+| Binary base points as lrand48 words (top-bit fingerprint, both bases); per-word/per-byte bit-reversal readings of B-163/SEED/XKEY; derived-bit checks | B-163, SEED, XKEY, NIST binary G | none |
 
 B-163 seed statistics sit at the random mean (Hamming weight 80, 80 runs, longest run 9,
 byte chi-square 12.8). Unrecoverable by design and therefore not excluded: X9.17 (3DES),
