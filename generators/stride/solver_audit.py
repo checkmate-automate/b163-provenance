@@ -1,4 +1,4 @@
-import sys, hashlib; sys.path.insert(0,'/home/claude/b163-provenance/generators')
+import sys, hashlib, os; sys.path.insert(0,os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from prefix_lattice import solve
 B=0x85e25bfe5c86226cdb12016f7553f9d0e693a268
 T={'B163':B,'SEED':0xd5014e4b60ef2ba8b6211b4062ba3224e0427dd3,'XKEY':0xbd029bbe7f51960bcf9edb2b61f06f0feb5a38b6}
