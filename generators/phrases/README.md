@@ -10,7 +10,8 @@ EBCDIC, packed 7-bit ASCII (all offsets), DEC SIXBIT and 6-bit a–z (all
 offsets), 5-bit a–z (all offsets), PDP-11 RAD-50 (both word orders), base-26,
 base-27, base-36, base-37 and decimal; each under big-endian, little-endian,
 bit-reversed and nibble-swapped byte orders. Scored by dictionary words (dwyl
-words_alpha, 370k entries) of length ≥3 in the decoded text. Best reading for
+words_alpha, 370k entries, `words_alpha.txt` shipped alongside; the script refuses
+to run without it) of length ≥3 in the decoded text. Best reading for
 B-163: one accidental three-letter word; the controls score the same. Nothing
 is readable. The decimal expansion (49 digits) has no digit run longer than 2.
 

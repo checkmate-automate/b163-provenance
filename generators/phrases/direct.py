@@ -4,13 +4,16 @@ S=bytes.fromhex('85E25BFE5C86226CDB12016F7553F9D0E693A268')
 CTL={'SEED':bytes.fromhex('D5014E4B60EF2BA8B6211B4062BA3224E0427DD3'),'XKEY':bytes.fromhex('BD029BBE7F51960BCF9EDB2B61F06F0FEB5A38B6')}
 import os
 words=set()
-# Word list path: first argument, then $WORDS_ALPHA, then words_alpha.txt beside this script.
-# Source: https://github.com/dwyl/english-words (words_alpha.txt, 370k entries); not vendored here.
-# Without it the small built-in list below is used, which scores far fewer incidental words.
+# Word list path: first argument, then $WORDS_ALPHA, then words_alpha.txt beside this script
+# (source: https://github.com/dwyl/english-words, words_alpha.txt, 370k entries; a copy is vendored here).
+# The script refuses to run without a full list: the built-in fallback was removed because a small list gives
+# the same "nothing readable" headline for the wrong reason.
+words=set()
 for p in (sys.argv[1] if len(sys.argv)>1 else '', os.environ.get('WORDS_ALPHA',''),
           os.path.join(os.path.dirname(os.path.abspath(__file__)),'words_alpha.txt')):
-    if p and os.path.exists(p): words|={w.strip().lower() for w in open(p,errors='ignore') if len(w.strip())>=3}
-if not words: words={w for w in "the and for are but not you all any can had her was one our out day get has him his how man new now old see two way who boy did its let put say she too use curve seed random jerry raise nsa nist field binary koblitz give deserves prime point order hash secure test".split()}
+    if p and os.path.exists(p): words|={w.strip().lower() for w in open(p,errors='ignore') if len(w.strip())>=3}; break
+if len(words)<100000:
+    sys.exit('direct.py: no full word list found (%d entries); supply words_alpha.txt (dwyl/english-words)' % len(words))
 def bitrev(b): return bytes(int(f'{x:08b}'[::-1],2) for x in b)
 def nibswap(b): return bytes(((x&15)<<4)|(x>>4) for x in b)
 def variants(b):

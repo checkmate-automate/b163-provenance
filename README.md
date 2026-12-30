@@ -97,6 +97,8 @@ sections 2 and 3.
 | Scattered-draw scan: chunks in order with arbitrary gaps within 64 outputs of clock-seeded lrand48 / rand, 1996–2000 raw and halved, 8 chunkings | seed, both chunk orders | 0 hits; planted control recovered | `generators/scatter/scatter.c` |
 | Unseeded-orbit positions (rand x₀=1, lrand48 default) of the seed's bytes and half-words | first 2²⁸ outputs | chance-level, non-monotone | `generators/scatter/orbit.c` |
 | SMT (Z3) scattered-draw model: KEA control solves instantly, B-163 tractable case 'unknown' | rand half-words W=32 | inconclusive by construction | `generators/scatter/modelB.py` |
+| Hex-digit (4-bit) packing: 40 outputs, 15 LCGs incl. MINSTD/RANDU/Maple, strides 1–8, 10 bit windows, both nibble orders, seed-free lattice | seed, byte- and bit-reversed; SEED, XKEY | none; planted control recovered | `generators/stride/nibble_sweep.py` |
+| MIRACL brand()/irand() (SWB 37/24/14 and 21/6/8): quick-start stream, seeds 0–2²⁴, clocks 1996–2000 raw and halved; words LS/MS, bytes, nibbles | seed | 0 hits; planted control recovered | `generators/miracl/mscan.c` |
 | Binary base points as lrand48 words (top-bit fingerprint, both bases); per-word/per-byte bit-reversal readings of B-163/SEED/XKEY; derived-bit checks | B-163, SEED, XKEY, NIST binary G | none |
 
 B-163 seed statistics sit at the random mean (Hamming weight 80, 80 runs, longest run 9,
